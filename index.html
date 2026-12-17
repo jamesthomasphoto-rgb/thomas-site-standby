@@ -36,7 +36,7 @@
 #ts-root .vg__n em{font-style:normal;font-size:.56rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-dark)}
 </style>
 </head><body>
-<div class="tv-ver" aria-hidden="true">v2.2</div>
+<div class="tv-ver" aria-hidden="true">v2.3</div>
 <script>(function(){try{var p=location.pathname;if(p!=="/"&&p!=="/index.html")return;if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(n&&n.type==="back_forward")return;if(document.referrer&&document.referrer.indexOf(location.origin)===0)return;var d=document.createElement("div");d.id="tw-intro";d.setAttribute("aria-hidden","true");d.style.cssText="position:fixed;inset:0;z-index:9000;background:#0c0c0c";document.body.appendChild(d);window.__twIntro=d;setTimeout(function(){if(!window.__twIntroRun&&d.parentNode)d.parentNode.removeChild(d)},2500)}catch(e){}})();</script>
 <!-- THOMAS® — THOMAS® — Multifamily Marketing, Social Media & Lease-Up Ads — Squarespace Code Block · generated 2026-09-13 -->
 <style>
@@ -1044,7 +1044,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
 @media(max-width:1024px){#ts-root .tq__grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){#ts-root .tq__grid{grid-template-columns:1fr}}
 #ts-root .eyebrow{letter-spacing:.24em}
-#ts-root .section{padding:clamp(72px,9vw,120px) 0}
+#ts-root .section{padding:clamp(56px,6.5vw,96px) 0}
 #ts-root .reel{padding:0!important}
 
 /* 13 Oct — James: rounded buttons, keep the hover shine */
@@ -1062,16 +1062,18 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
       <p class="lead" style="margin-top:22px">All of it built for one thing: <strong style="color:var(--ink)">leasing velocity.</strong> For multifamily owners, developers, property managers &amp; CRE brokers — nationwide, since 2015.</p>
     </div></div></div>
 </section>
-<section class="phero phero--part" id="social" aria-label="Social media">
+<!-- v2.3 Jay 12/17: consolidated out, was "Social that leases. (social media opener)"
+<section class="phero phero- -part" id="social" aria-label="Social media">
   <div class="phero__media" style="background-image:url('/assets/work/social-disc-lifestyle-models.jpg');background-position:center 55%"></div>
   <div class="phero__scrim"></div>
   <div class="phero__inner">
     <p class="phero__eyebrow"><span class="secno">03</span>Social media</p>
     <h2 class="phero__title">Social that <span class="i">leases.</span></h2>
     <p class="phero__sub">Run daily by the same team that shoots it — reels, stories, community and DMs, so what renters see makes them book the tour.</p>
-    <div class="phero__cta"><a href="#feeds" class="btn btn--lg">See the feeds <span class="ar">→</span></a></div>
+    <div class="phero__cta"><a href="#feeds" class="btn btn- -lg">See the feeds <span class="ar">→</span></a></div>
   </div>
 </section>
+-->
 <!-- v2.2 Jay 12/17: consolidated, was section 05 (feed front door, text merged into The feeds)
 <section class="feat" aria-label="A community Instagram feed run by THOMAS">
   <div class="feat__in">
@@ -1080,9 +1082,10 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
   </div>
 </section>
 -->
-<section class="fgrid" id="feeds" aria-label="Social media feeds from our work">
+<section class="fgrid" id="social" aria-label="Social media">
+  <span id="feeds"></span>
   <div class="fgrid__in">
-    <div class="fgrid__head"><div><p class="eyebrow">The feeds</p><h2 class="title">The feed renters <span class="i">judge you on.</span></h2></div><p class="lead">A prospect forms an opinion of your community on their phone before they ever call. We run the whole account, planned, shot, designed and posted by one team, so what they see makes them book the tour.</p></div>
+    <div class="fgrid__head"><div><p class="eyebrow"><span class="secno">03</span>Social media</p><h2 class="title">The feed renters <span class="i">judge you on.</span></h2></div><p class="lead">Social that leases. A prospect forms an opinion of your community on their phone before they ever call. We run the whole account, planned, shot, designed and posted by one team, so what they see makes them book the tour.</p></div>
     <div class="fgrid__row">
       <figure class="fgrid__c"><img src="/assets/social/feed-grove-central.jpg" alt="Instagram feed grid for Grove Central" width="900" height="900" loading="lazy" decoding="async"><figcaption><span>01</span><span>Grove Central</span></figcaption></figure>
       <figure class="fgrid__c"><img src="/assets/social/feed-metro-edgewater.jpg" alt="Instagram feed grid for Metro Edgewater" width="900" height="900" loading="lazy" decoding="async"><figcaption><span>02</span><span>Metro Edgewater</span></figcaption></figure>
@@ -1094,7 +1097,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
 <section class="section section--dark" id="reels" aria-label="Reels">
   <div class="dk">
     <div class="dk__head">
-      <p class="eyebrow">The reels</p>
+      <p class="eyebrow"><span class="secno">04</span>The reels</p>
       <h2 class="title">Lifestyle that <span class="i">stops the scroll.</span></h2>
       <p class="lead" style="margin-top:22px">Vertical, shot on property and cut to be posted. Real footage from Metro Edgewater, Miami.</p>
     </div>
@@ -1107,22 +1110,25 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     </div>
   </div>
 </section>
-<section class="phero phero--part" id="leads" aria-label="Lead generation and ads">
+<!-- v2.3 Jay 12/17: consolidated out, was "Ads that fill the funnel. (lead gen opener)"
+<section class="phero phero- -part" id="leads" aria-label="Lead generation and ads">
   <div class="phero__media" style="background-image:url('/img/deck/gc-night.jpg');background-position:center 45%"></div>
   <div class="phero__scrim"></div>
   <div class="phero__inner">
     <p class="phero__eyebrow"><span class="secno">04</span>Lead generation &amp; ads</p>
     <h2 class="phero__title">Ads that <span class="i">fill the funnel.</span></h2>
     <p class="phero__sub">Paid ads aimed at the renters who fit your building. Every lead tracked and on your leasing team’s phone in seconds.</p>
-    <div class="phero__cta"><a href="#leads-how" class="btn btn--lg">How the ads work <span class="ar">→</span></a></div>
+    <div class="phero__cta"><a href="#leads-how" class="btn btn- -lg">How the ads work <span class="ar">→</span></a></div>
   </div>
 </section>
-<section class="section" id="leads-how" aria-label="How the ads work">
-<div class="sec"><div class="head"><p class="eyebrow">How the ads work</p><h2 class="title">Aimed. Captured. <span class="i">Tracked.</span></h2><p class=lead>Meta and Google ads built from footage we already own — and swapped the day a hook cools. One shoot becomes 60 ad hooks, so the fix is live the same day, not six months later.</p></div>
+-->
+<section class="section" id="leads" aria-label="Lead generation and ads">
+<span id="leads-how"></span>
+<div class="sec"><div class="head"><p class="eyebrow"><span class="secno">05</span>Lead generation &amp; ads</p><h2 class="title">Ads that <span class="i">fill the funnel.</span></h2><p class=lead>Meta and Google ads built from footage we already own — and swapped the day a hook cools. One shoot becomes 60 ad hooks, so the fix is live the same day, not six months later.</p></div>
     <div class="steps"><div><span class="n">01</span><h3 class="t">Aim it</h3><p>Meta and Google ads aimed only at the renters who fit your building.</p></div><div><span class="n">02</span><h3 class="t">Capture it</h3><p>Traffic lands on pages built to capture a lead, not to browse.</p></div><div><span class="n">03</span><h3 class="t">Deliver it</h3><p>Every lead tracked and sent to your leasing team in seconds.</p></div><div><span class="n">04</span><h3 class="t">Prove it</h3><p>A live dashboard shows every click, form and lease, so you see what’s working.</p></div></div>
     <p class="cs__note">Ad spend stays in your own ad account, funded by you, fully visible and never marked up. We build and run the campaigns.</p>
   </div>
-<div class="sec" id="leads-funnel"><div class="head"><p class="eyebrow">Leads · The funnel</p><h2 class="title">From the feed to <span class="i">the lease.</span></h2><p class="lead">Grove Central, Miami, 402 units. Every step counted, from the first impression to the signed lease.</p></div>
+<div class="sec" id="leads-funnel" style="margin-top:clamp(44px,5vw,72px)"><div class="head"><p class="eyebrow">The funnel</p><h2 class="title">From the feed to <span class="i">the lease.</span></h2><p class="lead">Grove Central, Miami, 402 units. Every step counted, from the first impression to the signed lease.</p></div>
   <figure class="fn" role="group" aria-label="Grove Central funnel: 4.6 million impressions, 444 thousand people reached, 1,417 qualified leads, over 30 percent leased in month one">
     <div class="fn__r"><span class="fn__k"><b>01</b>Impressions</span><span class="fn__b" style="--w:100%"><em>4.6M+</em></span></div>
     <div class="fn__r"><span class="fn__k"><b>02</b>People reached</span><span class="fn__b" style="--w:78%"><em>444K+</em></span></div>
@@ -1141,20 +1147,23 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
   </div>
 </section>
 -->
-<section class="phero phero--part" id="leasing" aria-label="Leasing">
+<!-- v2.3 Jay 12/17: consolidated out, was "Leasing, start to full. (leasing opener)"
+<section class="phero phero- -part" id="leasing" aria-label="Leasing">
   <div class="phero__media" style="background-image:url('/img/deck/gc-dusk-aerial.jpg');background-position:center 45%"></div>
   <div class="phero__scrim"></div>
   <div class="phero__inner">
     <p class="phero__eyebrow"><span class="secno">05</span>Leasing</p>
     <h2 class="phero__title">Leasing, <span class="i">start to full.</span></h2>
     <p class="phero__sub">From before the doors open to a full building — one team, the result in writing.</p>
-    <div class="phero__cta"><a href="#o-offer" class="btn btn--lg">See the offer <span class="ar">→</span></a></div>
+    <div class="phero__cta"><a href="#o-offer" class="btn btn- -lg">See the offer <span class="ar">→</span></a></div>
   </div>
 </section>
-<section class="section section--dark" id="o-problem" aria-label="The problem">
+-->
+<section class="section section--dark" id="leasing" aria-label="Leasing">
+<span id="o-problem"></span>
   <div class="dk">
     <div class="dk__head reveal">
-      <p class="eyebrow">Leasing · The problem</p>
+      <p class="eyebrow"><span class="secno">06</span>Leasing</p>
       <h2 class="title">You just need <span class="i">renters.</span></h2>
       <p class="lead" style="margin-top:22px">Everything else is in the way of it. In almost every building we walk into, one of three things is true.</p>
     </div>
@@ -1164,8 +1173,10 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
       <div class="dk__cell"><div class="dk__n">03</div><div class="dk__t">Flying blind</div><p>A lot riding on the bridge loan, money going out to vendors — and no metrics telling you what’s actually producing leases.</p></div>
     </div>
     <p class="dk__punch reveal">Now picture the other version: units moving ahead of schedule, a building people are talking about, and a dashboard that tells you exactly which piece did it. Same spend.</p>
+    <div class="dk__cta-row reveal" style="margin-top:30px"><a href="#o-offer" class="btn">See the offer <span class="ar">→</span></a></div>
   </div>
 </section>
+<!-- v2.3 Jay 12/17: consolidated out, was "Your marketing isn’t broken. It’s fragmented. (fragmented-vendors explainer)"
 <section class="section" id="o-diagnosis" aria-label="The diagnosis">
   <div class="dk">
     <div class="dk__head reveal">
@@ -1174,16 +1185,18 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
       <p class="lead" style="margin-top:22px">Four vendors who never talk: a photographer who shoots and leaves, an editor who never sees the ad, a media buyer running whatever she’s handed, a social manager posting on a calendar disconnected from all of it.</p>
     </div>
     <div class="dk__vs reveal">
-      <div><div class="vg vg--split" aria-hidden="true"><span class="vg__c" style="top:6%;left:3%">Photographer</span><span class="vg__c" style="top:62%;left:8%">Editor</span><span class="vg__c" style="top:14%;right:4%">Media buyer</span><span class="vg__c" style="bottom:4%;right:10%">Social manager</span><i class="vg__d" style="top:30%;left:20%;width:16%;transform:rotate(18deg)"></i><i class="vg__d" style="top:56%;left:44%;width:14%;transform:rotate(-24deg)"></i><i class="vg__d" style="top:40%;right:30%;width:12%;transform:rotate(60deg)"></i><span class="vg__q" style="top:44%;left:36%">?</span><span class="vg__q" style="top:68%;right:34%">?</span></div><div class="dk__n">Four vendors</div><div class="dk__t">Six months.</div><p>Ad underperforms → brief the shooter → wait on a quote → schedule a shoot → wait on the edit → hand it to the buyer → relaunch. Meanwhile the building sits.</p></div>
-      <div><div class="vg vg--one" aria-hidden="true"><span class="vg__tag">One team</span><div class="vg__row"><span class="vg__n"><b></b><em>Content</em></span><span class="vg__n"><b></b><em>Social</em></span><span class="vg__n"><b></b><em>Reach</em></span><span class="vg__n"><b></b><em>Ads</em></span><span class="vg__n"><b></b><em>Leads</em></span><span class="vg__n"><b></b><em>Leases</em></span></div></div><div class="dk__n">One team</div><div class="dk__t">Same day.</div><p>Ad underperforms → swap the hook, recut from footage we already have → live. One shoot becomes 60 ad hooks.</p></div>
+      <div><div class="vg vg- -split" aria-hidden="true"><span class="vg__c" style="top:6%;left:3%">Photographer</span><span class="vg__c" style="top:62%;left:8%">Editor</span><span class="vg__c" style="top:14%;right:4%">Media buyer</span><span class="vg__c" style="bottom:4%;right:10%">Social manager</span><i class="vg__d" style="top:30%;left:20%;width:16%;transform:rotate(18deg)"></i><i class="vg__d" style="top:56%;left:44%;width:14%;transform:rotate(-24deg)"></i><i class="vg__d" style="top:40%;right:30%;width:12%;transform:rotate(60deg)"></i><span class="vg__q" style="top:44%;left:36%">?</span><span class="vg__q" style="top:68%;right:34%">?</span></div><div class="dk__n">Four vendors</div><div class="dk__t">Six months.</div><p>Ad underperforms → brief the shooter → wait on a quote → schedule a shoot → wait on the edit → hand it to the buyer → relaunch. Meanwhile the building sits.</p></div>
+      <div><div class="vg vg- -one" aria-hidden="true"><span class="vg__tag">One team</span><div class="vg__row"><span class="vg__n"><b></b><em>Content</em></span><span class="vg__n"><b></b><em>Social</em></span><span class="vg__n"><b></b><em>Reach</em></span><span class="vg__n"><b></b><em>Ads</em></span><span class="vg__n"><b></b><em>Leads</em></span><span class="vg__n"><b></b><em>Leases</em></span></div></div><div class="dk__n">One team</div><div class="dk__t">Same day.</div><p>Ad underperforms → swap the hook, recut from footage we already have → live. One shoot becomes 60 ad hooks.</p></div>
     </div>
     <p class="dk__punch reveal">It was never four separate vendors. It’s one circuit: content → social → reach → ads → leads → leases.</p>
   </div>
 </section>
-<section class="section section--dark dk__center" id="o-vacancy" aria-label="The number that matters">
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "Every empty day has a price. (vacancy stat band)"
+<section class="section section- -dark dk__center" id="o-vacancy" aria-label="The number that matters">
   <div class="dk">
     <div class="dk__head reveal">
-      <p class="eyebrow eyebrow--center">The number that matters</p>
+      <p class="eyebrow eyebrow- -center">The number that matters</p>
       <h2 class="title">Every empty day has a <span class="i">price.</span></h2>
       <p class="lead" style="margin-top:22px">You know your building’s numbers. A simple example: 400 units at $2,600 blended rent is roughly $1.05M a month at full occupancy — about $35,000 a day.</p>
     </div>
@@ -1195,6 +1208,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     <p class="dk__punch reveal">Whatever we charge is less than a few days of vacancy. That’s the whole argument.</p>
   </div>
 </section>
+-->
 <!-- v2.2 Jay 12/17: consolidated, was section 16 (how we lease, duplicate of the five pieces and the compounding circuit)
 <section class="section" id="o-how" aria-label="How we lease your building">
 <div class="sec"><div class="head"><p class="eyebrow">How it works</p><h2 class="title">How we lease <span class="i">your building.</span></h2><p class=lead>Renters decide on their phone in about four seconds. We make your building win those four seconds — then put it in front of every renter in your market until they book a tour.</p></div>
@@ -1203,7 +1217,8 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
   </div>
 </section>
 -->
-<section class="section section--dark" id="compound" aria-label="Why the method compounds">
+<!-- v2.3 Jay 12/17: consolidated out, was "One circuit. Faster every turn. (compounding chart, repeats the circuit and Grove Central numbers)"
+<section class="section section- -dark" id="compound" aria-label="Why the method compounds">
   <div class="dk">
     <div class="dk__head">
       <p class="eyebrow">Why it compounds</p>
@@ -1215,13 +1230,13 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
       <div class="cp__b">
         <figure class="bc" role="group" aria-label="Time to fix an underperforming ad: four vendors take six months, one team does it the same day">
           <p class="bc__h">Fixing an ad that cools</p>
-          <div class="bc__r"><span class="bc__k">Four vendors</span><span class="bc__t"><i style="--w:100%"></i></span><span class="bc__v">Six months</span></div>
-          <div class="bc__r bc__r--on"><span class="bc__k">One team</span><span class="bc__t"><i style="--w:1.2%"></i></span><span class="bc__v">Same day</span></div>
+          <div class="bc__r"><span class="bc__k">Four vendors</span><span class="bc__t"><i style="- -w:100%"></i></span><span class="bc__v">Six months</span></div>
+          <div class="bc__r bc__r- -on"><span class="bc__k">One team</span><span class="bc__t"><i style="- -w:1.2%"></i></span><span class="bc__v">Same day</span></div>
         </figure>
         <figure class="bc" role="group" aria-label="Time to fill: comparable Class A lease-ups took 11 to 15 months to stabilize; Grove Central was over 30 percent leased in its first month">
           <p class="bc__h">Filling the building, in months</p>
-          <div class="bc__r"><span class="bc__k">Comparable Class A lease-ups</span><span class="bc__t"><i style="--l:73.33%;--w:26.67%"></i></span><span class="bc__v">11 to 15 to stabilize</span></div>
-          <div class="bc__r bc__r--on"><span class="bc__k">Grove Central</span><span class="bc__t"><i style="--l:0%;--w:6.67%"></i></span><span class="bc__v">30%+ leased in month one</span></div>
+          <div class="bc__r"><span class="bc__k">Comparable Class A lease-ups</span><span class="bc__t"><i style="- -l:73.33%;- -w:26.67%"></i></span><span class="bc__v">11 to 15 to stabilize</span></div>
+          <div class="bc__r bc__r- -on"><span class="bc__k">Grove Central</span><span class="bc__t"><i style="- -l:0%;- -w:6.67%"></i></span><span class="bc__v">30%+ leased in month one</span></div>
           <div class="bc__ax" aria-hidden="true"><span>Months</span><span class="bc__ax2"><b>0</b><b>5</b><b>10</b><b>15</b></span></div>
         </figure>
         <p class="bc__n">Grove Central, Miami, 2024. Comparable Class A lease-ups took 11 to 15 months to stabilize; Grove Central was 30%+ leased in its first month.</p>
@@ -1229,6 +1244,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     </div>
   </div>
 </section>
+-->
 <!-- v2.2 Jay 12/17: consolidated, was section 18 (photo band, repeated Grove Central caption)
 <section class="band" aria-label="Grove Central · Coconut Grove, Miami" style="background-image:url('/img/metro-lifestyle-c.jpg');background-position:center 40%"><span class="secno secno- -abs">18</span>
   <div class="band__scrim"></div>
@@ -1254,15 +1270,31 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
   </div>
 </section>
 -->
-<section class="phero phero--part" id="content" aria-label="Content creation">
+<!-- v2.3 Jay 12/17: consolidated out, was "Content shot for the ads. (content opener, heading moved onto the shoots gallery)"
+<section class="phero phero- -part" id="content" aria-label="Content creation">
   <div class="phero__media" style="background-image:url('/img/deck/bs-dusk.jpg');background-position:center 50%"></div>
   <div class="phero__scrim"></div>
   <div class="phero__inner">
     <p class="phero__eyebrow"><span class="secno">06</span>Content creation</p>
     <h2 class="phero__title">Content shot <span class="i">for the ads.</span></h2>
     <p class="phero__sub">Photo, video, drone and 3D — crews on site in 24–48 hours, shot for the ads, not the brochure.</p>
-    <div class="phero__cta"><a href="#b-shoots" class="btn btn--lg">See the shoot menu <span class="ar">→</span></a></div>
+    <div class="phero__cta"><a href="#b-shoots" class="btn btn- -lg">See the shoot menu <span class="ar">→</span></a></div>
   </div>
+</section>
+-->
+<section class="section" id="content" aria-label="Content creation">
+<span id="b-shoots"></span><span id="work"></span>
+<div class="sec"><div class="head"><p class="eyebrow"><span class="secno">07</span>Content creation</p><h2 class="title">Content shot <span class="i">for the ads.</span></h2><p class=lead>Crews on site in 24–48 hours. Ground and aerial photography, twilight, cinematic video, 3D renderings and location maps — shot and delivered as one package, ready for the ads, the feed and the OM.</p></div>
+    <div class="pg">
+      <div class="pg__c pg__c--w" style="background-image:url('/assets/work/grove-central-aerial-2.jpg')"><span>Aerial &amp; drone</span></div>
+      <div class="pg__c" style="background-image:url('/img/db44793723b2a5.jpg')"><span>Twilight</span></div>
+      <div class="pg__c" style="background-image:url('/assets/work/grove-central-interior.jpg')"><span>Interiors</span></div>
+      <div class="pg__c" style="background-image:url('/img/57fc94c8c5a381.jpg')"><span>Amenities</span></div>
+      <div class="pg__c" style="background-image:url('/img/44379a20acfbb2.jpg')"><span>Exteriors</span></div>
+      <div class="pg__c pg__c--w" style="background-image:url('/img/9a63b5689484dc.jpg')"><span>Location &amp; submarket</span></div>
+      <div class="pg__c" style="background-image:url('/img/3a6c305e07670d.jpg')"><span>3D renderings</span></div>
+    </div>
+    <div style="margin-top:30px"><a href="/portfolio" class="btn">See every shoot we&rsquo;ve done <span class="ar">→</span></a></div></div>
 </section>
 <section class="section section--dark reel" id="reel" aria-label="The reel" style="padding:0">
   <div class="reel__frame">
@@ -1274,46 +1306,38 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     <div class="reel__cap reel__cap--br"><span class="k">Shot, cut and run by THOMAS</span></div>
   </div>
 </section>
-<section class="section" id="b-shoots" aria-label="What we shoot">
-<div class="sec"><div class="head"><p class="eyebrow">The shoots</p><h2 class="title">Everything the shoot <span class="i">delivers.</span></h2><p class=lead>Ground and aerial photography, twilight, cinematic video, 3D renderings and location maps — shot and delivered as one package, ready for the ads, the feed and the OM.</p></div>
-    <div class="pg">
-      <div class="pg__c pg__c--w" style="background-image:url('/assets/work/grove-central-aerial-2.jpg')"><span>Aerial &amp; drone</span></div>
-      <div class="pg__c" style="background-image:url('/img/db44793723b2a5.jpg')"><span>Twilight</span></div>
-      <div class="pg__c" style="background-image:url('/assets/work/grove-central-interior.jpg')"><span>Interiors</span></div>
-      <div class="pg__c" style="background-image:url('/img/57fc94c8c5a381.jpg')"><span>Amenities</span></div>
-      <div class="pg__c" style="background-image:url('/img/44379a20acfbb2.jpg')"><span>Exteriors</span></div>
-      <div class="pg__c pg__c--w" style="background-image:url('/img/9a63b5689484dc.jpg')"><span>Location &amp; submarket</span></div>
-      <div class="pg__c" style="background-image:url('/img/3a6c305e07670d.jpg')"><span>3D renderings</span></div>
-    </div></div>
-</section>
 <!-- v2.2 Jay 12/17: consolidated, was section 23 (photo band)
 <section class="band" aria-label="Aerial series" style="background-image:url('/img/113d087ddfaae8.jpg');background-position:center"><span class="secno secno- -abs">23</span>
   <div class="band__scrim"></div>
   <div class="band__cap"><span class="k">Aerial series</span><span class="t">The cover shot that sells the story.</span></div>
 </section>
 -->
-<section class="section section--paper2" id="b-last-shoot" aria-label="The last shoot">
+<!-- v2.3 Jay 12/17: consolidated out, was "Biscayne Shores. One visit. (second gallery)"
+<section class="section section- -paper2" id="b-last-shoot" aria-label="The last shoot">
 <div class="sec"><div class="head"><p class="eyebrow">The last shoot</p><h2 class="title">Biscayne Shores. <span class="i">One visit.</span></h2><p class=lead>Ground, aerial, twilight, amenities and units — everything the OM and the launch email needed, shot in a single day and delivered in 48 hours. Tap any frame.</p></div>
-    <div class="pg pg--shoot">
-      <div style="background-image:url('/img/a834be0d031a51.jpg')" class="pg__c pg__c--w lbx" data-src="/img/a834be0d031a51.jpg" data-cap="Biscayne Shores · Miami — aerial"><span>Aerial</span></div>
+    <div class="pg pg- -shoot">
+      <div style="background-image:url('/img/a834be0d031a51.jpg')" class="pg__c pg__c- -w lbx" data-src="/img/a834be0d031a51.jpg" data-cap="Biscayne Shores · Miami — aerial"><span>Aerial</span></div>
       <div style="background-image:url('/img/72efc08519dc3e.jpg')" class="pg__c lbx" data-src="/img/72efc08519dc3e.jpg" data-cap="Biscayne Shores — pool at sunset"><span>Twilight</span></div>
       <div style="background-image:url('/img/1dbf0f126cbfe1.jpg')" class="pg__c lbx" data-src="/img/1dbf0f126cbfe1.jpg" data-cap="Biscayne Shores — tower and bay"><span>Exterior</span></div>
       <div style="background-image:url('/img/9426c3cc58a569.jpg')" class="pg__c lbx" data-src="/img/9426c3cc58a569.jpg" data-cap="Biscayne Shores — pool deck"><span>Amenities</span></div>
       <div style="background-image:url('/img/fa749649c9df5e.jpg')" class="pg__c lbx" data-src="/img/fa749649c9df5e.jpg" data-cap="Biscayne Shores — club room"><span>Interiors</span></div>
-      <div style="background-image:url('/img/3d0c2daf3e5115.jpg')" class="pg__c pg__c--w lbx" data-src="/img/3d0c2daf3e5115.jpg" data-cap="Biscayne Shores — bayfront context"><span>Location</span></div>
+      <div style="background-image:url('/img/3d0c2daf3e5115.jpg')" class="pg__c pg__c- -w lbx" data-src="/img/3d0c2daf3e5115.jpg" data-cap="Biscayne Shores — bayfront context"><span>Location</span></div>
       <div style="background-image:url('/img/56267788722dcc.jpg')" class="pg__c lbx" data-src="/img/56267788722dcc.jpg" data-cap="Biscayne Shores — residence"><span>Units</span></div>
       <div style="background-image:url('/img/67fb458dfcb631.jpg')" class="pg__c lbx" data-src="/img/67fb458dfcb631.jpg" data-cap="Biscayne Shores — kitchen"><span>Units</span></div>
       <div style="background-image:url('/img/e4e5ad6f5b69ff.jpg')" class="pg__c lbx" data-src="/img/e4e5ad6f5b69ff.jpg" data-cap="Biscayne Shores — fitness"><span>Amenities</span></div>
       <div style="background-image:url('/img/a861e7fdcde527.jpg')" class="pg__c lbx" data-src="/img/a861e7fdcde527.jpg" data-cap="Biscayne Shores — lobby"><span>Arrival</span></div>
       <div style="background-image:url('/img/bed9209081de9c.jpg')" class="pg__c lbx" data-src="/img/bed9209081de9c.jpg" data-cap="Biscayne Shores — work lounge"><span>Interiors</span></div>
-      <div style="background-image:url('/img/774f9d285e1797.jpg')" class="pg__c pg__c--w lbx" data-src="/img/774f9d285e1797.jpg" data-cap="Biscayne Shores — waterfront"><span>Aerial</span></div>
+      <div style="background-image:url('/img/774f9d285e1797.jpg')" class="pg__c pg__c- -w lbx" data-src="/img/774f9d285e1797.jpg" data-cap="Biscayne Shores — waterfront"><span>Aerial</span></div>
     </div>
     <p class="cs__note">This is one listing, one day on site. Every shoot on the rate card looks like this.</p>
   </div>
 </section>
+-->
+<!-- v2.3 Jay 12/17: real cut, one section per idea: hero, clients, what we do, social, reels, lead gen, leasing, content, the commercial, proof, who we work with, pricing, founder, FAQ, book a call. Owners/managers/brokers sub-pages folded into door cards + one Pricing block. Every removed block is kept in a v2.3 comment. -->
 <!-- v2.2 Jay 12/17: consolidated 52 numbered sections to 15, order is hero, social, lead gen, leasing, content, where we work, proof, who we work with (owners, managers, investment sales with their offers), founder, FAQ, book a call. Imagery refreshed from the Nov deck kit and the Sept 9 deck: img/deck/. -->
 <!-- v2.1 12/17: hero positioning, official Metro commercial, lifestyle door cards, Reels section, funnel + compounding charts. -->
 <!-- v2.0 Jay 12/17: 3D Miami buildings hidden, not in use for now. Remove hidden to bring back. -->
+<!-- v2.3 Jay 12/17: consolidated out, was "Miami, building by building. (hidden 3D Miami)"
 <section class="mia" id="miami" hidden style="display:none" aria-label="Interactive Miami: our buildings in 3D">
 <div class="mia__in">
   <div class="mia__head"><div><p class="eyebrow">Home base</p><h2 class="title">Miami, <span class="i">building by building.</span></h2></div><p class="lead">Drag to look around. Tap a building to fly in, then step inside the shoot.</p></div>
@@ -1327,13 +1351,15 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
   <div class="mia__chips" id="twChips" role="group" aria-label="Places in the scene"></div>
 </div>
 </section>
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "The content everyone eventually calls us for. (portfolio grid, extra gallery; nav Work still lands on the content gallery)"
 <section class="section work" id="work" aria-label="Portfolio">
   <div class="work__head reveal" style="flex-direction:column;align-items:flex-start;gap:28px;margin-bottom:0">
     <div>
       <p class="eyebrow">Portfolio</p>
       <h2 class="title">The content everyone <span class="i">eventually calls us for.</span></h2>
     </div>
-    <a href="/portfolio" class="btn btn--lg">See every shoot we&rsquo;ve done <span class="ar">→</span></a>
+    <a href="/portfolio" class="btn btn- -lg">See every shoot we&rsquo;ve done <span class="ar">→</span></a>
   </div>
   <div class="work__grid" style="margin-top:clamp(28px,4vw,48px)">
     <a class="wcard" href="/portfolio" aria-label="Grove Central — see the portfolio"><div class="wcard__img" style="background-image:url(/assets/home/grove-central.jpg)"></div><div class="wcard__scrim"></div><div class="wcard__meta"><div class="wcard__type">Photography · Twilight</div><div class="wcard__title">Grove Central</div></div></a>
@@ -1346,7 +1372,9 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     <a class="wcard" href="/portfolio" aria-label="Pool deck aerial — see the portfolio"><div class="wcard__img" style="background-image:url(/img/deck/cd-pool-aerial.jpg)"></div><div class="wcard__scrim"></div><div class="wcard__meta"><div class="wcard__type">Drone</div><div class="wcard__title">Pool deck aerial</div></div></a>
   </div>
 </section>
-<section class="section section--dark" id="coverage" aria-label="Nationwide coverage">
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "Every city. Every state. All fifty. (coverage stat band + map)"
+<section class="section section- -dark" id="coverage" aria-label="Nationwide coverage">
   <div class="container">
     <div class="cov__grid">
       <div>
@@ -1379,23 +1407,58 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     </div>
   </div>
 </section>
+-->
 <!-- v2.0: one page, reordered - social, ads and leads, leasing, content creation, then who we work with, proof, offer, start. Owners, managers and brokers content lives here (old pages redirect). -->
-<section class="section section--dark" id="proof" aria-label="Proof — Greystar">
+<section class="section section--dark" id="proof" aria-label="Proof">
 <div class="sec">
     <p class="eyebrow eyebrow--center" style="display:flex"><span class="secno">08</span>Proof · In Greystar’s words</p>
     <blockquote class="pf__q">“Our two highest-performing lease-ups are Metro Edgewater &amp; Grove Central. Neither used apartments.com Diamond Plus, and SEM spend was south of $7,000 at both. The only thing those two properties have in common is they use THOMAS.”</blockquote>
     <p class="pf__who">Greystar</p>
     <p class="pf__q2">“I’ve never seen a building lease that fast.” <span>— Laura Wentworth, Greystar</span></p>
+    <p class="pf__who" id="o-case-study" style="margin-top:clamp(44px,5vw,64px)">Grove Central · Miami, 2024 · 402 units</p>
+    <div class="pf__nums" id="o-case-numbers" style="margin-top:18px">
+      <div><b>30%+</b><span>Leased in month one</span></div>
+      <div><b>444K+</b><span>People reached</span></div>
+      <div><b>4.6M+</b><span>Impressions</span></div>
+      <div><b>1,417+</b><span>Qualified leads</span></div>
+    </div>
+    <p class="pf__who" style="text-transform:none;letter-spacing:0;font-size:.95rem;max-width:60ch;margin-left:auto;margin-right:auto">Comparable Class A lease-ups that year took 11 to 15 months to stabilize, several on concessions. This building was 30%+ leased in its first month.</p>
+    <div class="dk__cta-row" style="justify-content:center;margin-top:22px"><a href="/case-study" class="btn btn--ghost">Read the full case study <span class="ar">→</span></a></div>
+    <div class="cs cs--one" id="o-case-studies" style="margin-top:clamp(40px,5vw,60px)">
+      <article class="cs__c">
+        <div class="cs__img" style="background-image:url('/img/a25c5d4f3b70b2.jpg')"></div>
+        <div class="cs__b">
+          <p class="cs__k">Metro Edgewater · Miami</p>
+          <h3 class="cs__t">The other top performer</h3>
+          <p class="cs__d">Greystar named two buildings as their highest-performing lease-ups. This is the second one. No apartments.com Diamond Plus. Search spend under $7K. Content, social and paid ads run by the same team that shot the building — including the commercial at the top of the home page.</p>
+          <ul class="cs__l"><li>Content, social and ads under one roof</li><li>Creative re-cut from footage we already owned</li><li>Leads tracked into the leasing team</li></ul>
+          <a class="tlink" href="/#reel">Watch the Metro film <span class="ar">→</span></a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
+<!-- v2.3 Jay 12/17: consolidated out, was "Proof · In Greystar’s words (original; text kept verbatim in the merged Proof section)"
+<section class="section section- -dark" id="proof" aria-label="Proof — Greystar">
+<div class="sec">
+    <p class="eyebrow eyebrow- -center" style="display:flex"><span class="secno">08</span>Proof · In Greystar’s words</p>
+    <blockquote class="pf__q">“Our two highest-performing lease-ups are Metro Edgewater &amp; Grove Central. Neither used apartments.com Diamond Plus, and SEM spend was south of $7,000 at both. The only thing those two properties have in common is they use THOMAS.”</blockquote>
+    <p class="pf__who">Greystar</p>
+    <p class="pf__q2">“I’ve never seen a building lease that fast.” <span>— Laura Wentworth, Greystar</span></p>
+  </div>
+</section>
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "Grove Central. (case study title card)"
 <section class="section dk__title-card" id="o-case-study" aria-label="Case study — Grove Central">
   <div class="dk reveal">
-    <p class="eyebrow eyebrow--center">Case study</p>
+    <p class="eyebrow eyebrow- -center">Case study</p>
     <h2 class="title">Grove<br><span class="i">Central.</span></h2>
     <p class="lead" style="max-width:52ch;margin:30px auto 0;text-align:center">Miami, 2024. The worst delivery year in a decade.</p>
   </div>
 </section>
-<section class="section section--dark" id="o-case-setup" aria-label="Case study — the setup">
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "From feed to full. (case study setup stat band)"
+<section class="section section- -dark" id="o-case-setup" aria-label="Case study — the setup">
   <div class="dk">
     <div class="dk__split">
       <div class="reveal">
@@ -1410,13 +1473,15 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
         <div class="dk__cell"><div class="dk__big">2 of 2</div><div class="dk__lb">Highest-performing lease-ups in the portfolio</div></div>
       </div>
     </div>
-    <div class="lstrip lstrip--in lstrip--3"><img src="/assets/miami/gc-aerial.jpg" alt="Grove Central aerial at dusk" loading="lazy" decoding="async"><img src="/assets/work/grove-central-detail.jpg" alt="Grove Central tower at twilight" loading="lazy" decoding="async"><img src="/img/deck/gc-clubroom.jpg" alt="Grove Central club room" loading="lazy" decoding="async"></div>
+    <div class="lstrip lstrip- -in lstrip- -3"><img src="/assets/miami/gc-aerial.jpg" alt="Grove Central aerial at dusk" loading="lazy" decoding="async"><img src="/assets/work/grove-central-detail.jpg" alt="Grove Central tower at twilight" loading="lazy" decoding="async"><img src="/img/deck/gc-clubroom.jpg" alt="Grove Central club room" loading="lazy" decoding="async"></div>
   </div>
 </section>
-<section class="section section--dark dk__center" id="o-case-numbers" aria-label="Case study — the numbers" style="padding-top:0">
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "Faster than the market. Month one. (numbers now in the Proof section)"
+<section class="section section- -dark dk__center" id="o-case-numbers" aria-label="Case study — the numbers" style="padding-top:0">
   <div class="dk">
     <div class="dk__head reveal">
-      <p class="eyebrow eyebrow--center">The numbers</p>
+      <p class="eyebrow eyebrow- -center">The numbers</p>
       <h2 class="title">Faster than the market.<br><span class="i">Month one.</span></h2>
       <p class="lead" style="margin-top:22px">Comparable Class A lease-ups that year took 11 to 15 months to stabilize, several on concessions. This building was 30%+ leased in its first month.</p>
     </div>
@@ -1426,10 +1491,12 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
       <div class="dk__cell"><div class="dk__big">4.6M+</div><div class="dk__lb">Impressions</div></div>
       <div class="dk__cell"><div class="dk__big">1,417+</div><div class="dk__lb">Qualified leads</div></div>
     </div>
-    <div class="dk__cta-row reveal" style="justify-content:center"><a href="/case-study" class="btn btn--ghost" style="border-color:rgba(246,245,241,.4);color:var(--paper)">Read the full case study <span class="ar">→</span></a></div>
+    <div class="dk__cta-row reveal" style="justify-content:center"><a href="/case-study" class="btn btn- -ghost" style="border-color:rgba(246,245,241,.4);color:var(- -paper)">Read the full case study <span class="ar">→</span></a></div>
   </div>
 </section>
-<section class="section section--paper2" id="o-case-studies" aria-label="More case studies">
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "Grove Central wasn’t the only one. (more case studies; Metro card now in the Proof section)"
+<section class="section section- -paper2" id="o-case-studies" aria-label="More case studies">
 <div class="sec"><div class="head"><p class="eyebrow">More case studies</p><h2 class="title">Grove Central wasn’t <span class="i">the only one.</span></h2><p class=lead>Same team, same playbook, different building. The Grove Central walkthrough is above. Here is the other one Greystar named.</p></div>
     <div class="cs">
       <article class="cs__c">
@@ -1442,7 +1509,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
           <a class="tlink" href="/#reel">Watch the Metro film <span class="ar">→</span></a>
         </div>
       </article>
-<!-- v2.2 Jay 12/17: consolidated, was section 32 card (Grove Central, repeats the walkthrough above)
+<!- - v2.2 Jay 12/17: consolidated, was section 32 card (Grove Central, repeats the walkthrough above)
       <article class="cs__c">
         <div class="cs__img" style="background-image:url('/assets/work/grove-central-pool-aerial.jpg')"></div>
         <div class="cs__b">
@@ -1453,15 +1520,17 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
           <a class="tlink" href="#o-case-study">Read the walkthrough <span class="ar">→</span></a>
         </div>
       </article>
--->
+- ->
     </div>
     <p class="cs__note">More buildings, more markets — 1105 Flats, Bardin Greene, Biscayne Shores, Verandas at City View and the rest of the book. Ask for the ones in your market on the call.</p>
   </div>
 </section>
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "The people who’d know keep saying the same thing. (testimonials)"
 <section class="section" id="testimonials" aria-label="What clients say">
   <div class="container">
     <div class="tw__head reveal">
-      <p class="eyebrow eyebrow--center">In their words</p>
+      <p class="eyebrow eyebrow- -center">In their words</p>
       <h2 class="title">The people who&rsquo;d know<br>keep saying the same thing.</h2>
     </div>
     <figure class="tq__feat reveal">
@@ -1479,17 +1548,19 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
       <figure class="tq__card"><blockquote class="tq__q">Love these pictures and greatly appreciate the quick turnaround!</blockquote><figcaption class="tq__by"><strong>Community Manager</strong><span>National Owner-Operator</span></figcaption></figure>
     </div>
     <p class="tq__note">Pulled straight from the inbox &mdash; real replies from owners, managers and brokers. Names withheld; the companies, you&rsquo;d recognize.</p>
-<!-- v2.2 Jay 12/17: consolidated, duplicate CTA from section 33 -->
+<!- - v2.2 Jay 12/17: consolidated, duplicate CTA from section 33 - ->
   </div>
 </section>
+-->
 <section class="section" id="doors" aria-label="Who we work with">
-<div class="sec"><div class="head"><p class="eyebrow"><span class="secno">09</span>Who we work with</p><h2 class="title">Three ways in. <span class="i">One team behind all of them.</span></h2><p class=lead>Owners and developers, property managers, investment sales brokers. Everything we do for each is right here, top to bottom.</p></div>
+<div class="sec"><div class="head"><p class="eyebrow"><span class="secno">09</span>Who we work with</p><h2 class="title">Three ways in. <span class="i">One team behind all of them.</span></h2><p class=lead>Owners and developers, property managers, investment sales brokers. Pick your door — the pricing for each is right below.</p></div>
     <div class="doors3">
-      <a class="door3" href="#owners" style="background-image:url('/img/deck/door-owners.jpg');background-position:center"><div class="door3__in"><span class="door3__k">Owners &amp; developers</span><h3 class="door3__t">Lease the building.</h3><p class="door3__d">The Lease-Up Sprint and the Occupancy Program — content, social and ads, with the result in writing.</p><span class="door3__go">See what we do →</span></div></a>
-      <a class="door3" href="#managers" style="background-image:url('/img/deck/door-managers.jpg');background-position:center"><div class="door3__in"><span class="door3__k">Property managers</span><h3 class="door3__t">Every community on brand.</h3><p class="door3__d">Social media for your whole portfolio, one standard, priced per property.</p><span class="door3__go">See the social program →</span></div></a>
-      <a class="door3" href="#brokers" style="background-image:url('/img/deck/door-brokers.jpg');background-position:center"><div class="door3__in"><span class="door3__k">Investment sales</span><h3 class="door3__t">Launch the listing.</h3><p class="door3__d">Photo, video, drone and 3D — scheduled in 48 hours, the delivery date in writing.</p><span class="door3__go">See the shoot menu →</span></div></a>
+      <a class="door3" id="owners" href="#o-offer" style="background-image:url('/img/deck/door-owners.jpg');background-position:center"><div class="door3__in"><span class="door3__k">Owners &amp; developers</span><h3 class="door3__t">Lease the building.</h3><p class="door3__d">The Lease-Up Sprint before delivery, the Occupancy Program after — content, social and ads, with two guarantees in the contract.</p><span class="door3__go">See the offer →</span></div></a>
+      <a class="door3" id="managers" href="#m-tiers" style="background-image:url('/img/deck/door-managers.jpg');background-position:center"><div class="door3__in"><span class="door3__k">Property managers</span><h3 class="door3__t">Every community on brand.</h3><p class="door3__d">Social media for your whole portfolio — one standard, four tiers priced per property, reporting to your marketing lead.</p><span class="door3__go">See the tiers →</span></div></a>
+      <a class="door3" id="brokers" href="#b-rates" style="background-image:url('/img/deck/door-brokers.jpg');background-position:center"><div class="door3__in"><span class="door3__k">Investment sales</span><h3 class="door3__t">Launch the listing.</h3><p class="door3__d">Photo, video, drone and 3D — 1,500+ deals shot, crew on site in 48 hours, the delivery date in writing.</p><span class="door3__go">See the rate card →</span></div></a>
     </div></div>
 </section>
+<!-- v2.3 Jay 12/17: consolidated out, was "Fill the building. Faster. (owners sub-page opener + photo strip)"
 <section class="phero" id="owners" aria-label="owners">
   <div class="phero__media" style="background-image:url('/img/deck/gc-dusk-tower.jpg');background-position:center 60%"></div>
   <div class="phero__scrim"></div>
@@ -1497,10 +1568,11 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     <p class="phero__eyebrow"><span class="secno">10</span>For owners &amp; developers</p>
     <h2 class="phero__title">Fill the building. <span class="i">Faster.</span></h2>
     <p class="phero__sub">The offer, the guarantees and the timeline — the Lease-Up Sprint and the Occupancy Program, with the result in writing.</p>
-    <div class="phero__cta"><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener" class="btn btn--lg">Book a lease-up audit <span class="ar">→</span></a><a href="#o-offer" class="btn btn--ghost btn--lg">See the offer</a></div>
+    <div class="phero__cta"><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener" class="btn btn- -lg">Book a lease-up audit <span class="ar">→</span></a><a href="#o-offer" class="btn btn- -ghost btn- -lg">See the offer</a></div>
   </div>
 </section>
-<div class="lstrip lstrip--full"><img src="/assets/work/grove-central-kitchen.jpg" alt="Resident kitchen and gathering space" loading="lazy" decoding="async"><img src="/img/deck/me-living.jpg" alt="Model residence living room" loading="lazy" decoding="async"><img src="/img/b3a60aa45b35e6.jpg" alt="Pool deck and lounge chairs over the bay" loading="lazy" decoding="async"><img src="/assets/work/portfolio-grid-01.jpg" alt="Resident clubhouse lounge" loading="lazy" decoding="async"></div>
+<div class="lstrip lstrip- -full"><img src="/assets/work/grove-central-kitchen.jpg" alt="Resident kitchen and gathering space" loading="lazy" decoding="async"><img src="/img/deck/me-living.jpg" alt="Model residence living room" loading="lazy" decoding="async"><img src="/img/b3a60aa45b35e6.jpg" alt="Pool deck and lounge chairs over the bay" loading="lazy" decoding="async"><img src="/assets/work/portfolio-grid-01.jpg" alt="Resident clubhouse lounge" loading="lazy" decoding="async"></div>
+-->
 <!-- v2.2 Jay 12/17: consolidated, was section 35 (straight answers, moved into the FAQ)
 <section class="section" id="o-objections" aria-label="Straight answers">
   <div class="dk">
@@ -1519,7 +1591,8 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
   </div>
 </section>
 -->
-<section class="section section--dark" id="o-offer" aria-label="The offer">
+<!-- v2.3 Jay 12/17: consolidated out, was "One building. One team. Full before the market notices you’re open. (owners offer + timeline + value grid; offer now compact in Pricing)"
+<section class="section section- -dark" id="o-offer" aria-label="The offer">
   <div class="dk">
     <div class="dk__head reveal">
       <p class="eyebrow">The offer</p>
@@ -1530,7 +1603,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
         <a href="#offer-occupancy" class="door"><span class="door__k">Already leased up</span><span class="door__t">The Occupancy Program</span><span class="door__p">Priced per property</span></a>
       </div>
     </div>
-<div class="lstrip lstrip--in"><img src="/assets/work/social-disc-photography-amenity.jpg" alt="Resident amenity kitchen" loading="lazy" decoding="async"><img src="/assets/work/biscayne-shores-clubhouse.jpg" alt="Clubhouse lounge" loading="lazy" decoding="async"><img src="/assets/work/metro-edgewater-hero.jpg" alt="Balconies over the bay" loading="lazy" decoding="async"><img src="/img/32966537f9562c.jpg" alt="Apartment building at twilight" loading="lazy" decoding="async"></div>
+<div class="lstrip lstrip- -in"><img src="/assets/work/social-disc-photography-amenity.jpg" alt="Resident amenity kitchen" loading="lazy" decoding="async"><img src="/assets/work/biscayne-shores-clubhouse.jpg" alt="Clubhouse lounge" loading="lazy" decoding="async"><img src="/assets/work/metro-edgewater-hero.jpg" alt="Balconies over the bay" loading="lazy" decoding="async"><img src="/img/32966537f9562c.jpg" alt="Apartment building at twilight" loading="lazy" decoding="async"></div>
     <div class="dk__offer reveal" id="offer-sprint">
       <div>
         <div class="dk__n">The Lease-Up Sprint · everything included</div>
@@ -1551,8 +1624,8 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
         <div class="dk__price">One number<small>One monthly fee, priced on the audit call · 90-day minimum · ad spend funded by you, never marked up</small></div>
         <div class="dk__gline"><span class="k">The Attention Guarantee</span><p>250,000+ local impressions and 1,000+ tour-page clicks in your first 60 days — or the next month is free, and we keep working until we hit it.</p></div>
         <div class="dk__gline"><span class="k">The Pace Guarantee</span><p>Launch with us 60+ days before delivery and you’ll be ahead of your own absorption plan by day 90 — or we work free until you are.</p></div>
-        <p style="color:var(--muted-dark);font-size:.9rem;line-height:1.55;margin-top:18px">On a 400-unit building that’s a day and a half of vacancy, once a month. Once the building is full, you move to the <strong style="color:var(--paper)">Occupancy Program</strong>.</p>
-        <a href="https://calendly.com/thomaspros" target="_blank" rel="noopener" class="btn" style="background:var(--paper);color:var(--ink);border-color:var(--paper);margin-top:24px">Book a lease-up audit <span class="ar">→</span></a>
+        <p style="color:var(- -muted-dark);font-size:.9rem;line-height:1.55;margin-top:18px">On a 400-unit building that’s a day and a half of vacancy, once a month. Once the building is full, you move to the <strong style="color:var(- -paper)">Occupancy Program</strong>.</p>
+        <a href="https://calendly.com/thomaspros" target="_blank" rel="noopener" class="btn" style="background:var(- -paper);color:var(- -ink);border-color:var(- -paper);margin-top:24px">Book a lease-up audit <span class="ar">→</span></a>
       </div>
     </div>
     <div class="dk__mini reveal">
@@ -1574,6 +1647,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     <div class="val"><div><span class="k">Dream outcome</span><div class="v">Full, faster</div><p>Ahead of your own absorption plan, with fewer concessions and a building people talk about.</p></div><div><span class="k">Likelihood</span><div class="v">Proven + guaranteed</div><p>Grove Central: 30%+ in month one. Two guarantees in the contract.</p></div><div><span class="k">Time to results</span><div class="v">Live in week two</div><p>Not a six-week onboarding. Crews in 24–48h, ad fixes the same day.</p></div><div><span class="k">Your effort</span><div class="v">Hand us logins</div><p>One call, one handoff. We shoot, post, run ads and report.</p></div></div>
   </div>
 </section>
+-->
 <!-- v2.2 Jay 12/17: consolidated, was section 37 (getting started, duplicate of the From yes to leases timeline)
 <section class="section" id="o-start" aria-label="Getting started">
   <div class="dk">
@@ -1594,6 +1668,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
   </div>
 </section>
 -->
+<!-- v2.3 Jay 12/17: consolidated out, was "Every community on brand. (managers sub-page opener)"
 <section class="phero" id="managers" aria-label="property-managers">
   <div class="phero__media" style="background-image:url('/img/dfa1148e74f067.jpg');background-position:center"></div>
   <div class="phero__scrim"></div>
@@ -1601,19 +1676,24 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     <p class="phero__eyebrow"><span class="secno">11</span>For property managers</p>
     <h2 class="phero__title">Every community <span class="i">on brand.</span></h2>
     <p class="phero__sub">We take over your properties’ social media and turn it into a leasing machine — every community, one standard, every month.</p>
-    <div class="phero__cta"><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener" class="btn btn--lg">Book a portfolio call <span class="ar">→</span></a><a href="#m-tiers" class="btn btn--ghost btn--lg">See the tiers</a></div>
+    <div class="phero__cta"><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener" class="btn btn- -lg">Book a portfolio call <span class="ar">→</span></a><a href="#m-tiers" class="btn btn- -ghost btn- -lg">See the tiers</a></div>
   </div>
 </section>
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "Great at one community. Silent at the next. (managers problem)"
 <section class="section" id="m-problem" aria-label="The problem">
 <div class="sec"><div class="head"><p class="eyebrow">The problem</p><h2 class="title">Great at one community. <span class="i">Silent at the next.</span></h2><p class=lead>Walk a ten-property portfolio and the split is always the same: one or two communities with great social, a handful posting leftovers, and a few that haven’t posted since 2019.</p></div>
-    <div class="steps steps--3"><div><span class="n">01</span><h3 class="t">Inconsistent</h3><p>Every community looks like a different company, run by whoever has time that week.</p></div><div><span class="n">02</span><h3 class="t">No time on-site</h3><p>Leasing, maintenance and residents come first. Social gets what’s left — usually nothing.</p></div><div><span class="n">03</span><h3 class="t">Nobody owns it</h3><p>Everyone’s job a little, nobody’s job fully. So it doesn’t happen.</p></div></div>
+    <div class="steps steps- -3"><div><span class="n">01</span><h3 class="t">Inconsistent</h3><p>Every community looks like a different company, run by whoever has time that week.</p></div><div><span class="n">02</span><h3 class="t">No time on-site</h3><p>Leasing, maintenance and residents come first. Social gets what’s left — usually nothing.</p></div><div><span class="n">03</span><h3 class="t">Nobody owns it</h3><p>Everyone’s job a little, nobody’s job fully. So it doesn’t happen.</p></div></div>
   </div>
 </section>
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "We make your team look good. (managers how we work)"
 <section class="section" id="m-how" aria-label="How we work">
 <div class="sec"><div class="head"><p class="eyebrow">How we work with your team</p><h2 class="title">We make your team <span class="i">look good.</span></h2><p class=lead>We report to the person carrying the marketing title — Regional Marketing Manager, Marketing Specialist, Community Manager — follow your brand standard, and run underneath your on-site team.</p></div>
     <div class="steps"><div><span class="n">01</span><h3 class="t">Shoot it</h3><p>Scheduled nationally, property by property, on the cadence each tier calls for.</p></div><div><span class="n">02</span><h3 class="t">Post it</h3><p>Scheduling and publishing handled centrally, on-brand, no on-site login needed. Every post passes four checks first: caption, fair housing, facts, brand.</p></div><div><span class="n">03</span><h3 class="t">Manage it</h3><p>Community and DMs at the tiers that call for it. Fair-housing compliant. You approve.</p></div><div><span class="n">04</span><h3 class="t">Report it</h3><p>Roll-up reporting across the portfolio — a real number for “how’s social doing?”</p></div></div>
   </div>
 </section>
+-->
 <!-- v2.2 Jay 12/17: consolidated, was section 41 (portfolio reporting, merged into How we work)
 <section class="feat feat- -rev" aria-label="THOMAS portfolio dashboard on phones">
   <div class="feat__in">
@@ -1622,28 +1702,33 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
   </div>
 </section>
 -->
-<section class="section section--paper2" id="m-tiers" aria-label="Pricing">
+<!-- v2.3 Jay 12/17: consolidated out, was "Every community on something. (social tiers; now rows in Pricing)"
+<section class="section section- -paper2" id="m-tiers" aria-label="Pricing">
 <div class="sec"><div class="head"><p class="eyebrow">Social tiers · per property</p><h2 class="title">Every community <span class="i">on something.</span></h2><p class=lead>Move a property up as it leases up and back down once it’s stabilized. Pricing is per property and drops at portfolio volume — we quote it on the call.</p></div>
     <div class="tiers">
-      <div class="tier"><span class="k">Get in the game</span><span class="t">Essentials</span><span class="per" style="margin-top:18px">Priced per property</span><ul><li>1 shoot day per quarter</li><li>2 reels a month</li><li>4 static posts a month</li><li>Scheduling + publishing</li><li>Quarterly report</li></ul><a class="btn btn--ghost" href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Choose Essentials</a></div>
-      <div class="tier"><span class="k">Stabilized &amp; steady</span><span class="t">Spotlight</span><span class="per" style="margin-top:18px">Priced per property</span><ul><li>1 shoot day per quarter</li><li>1 reel + 8 posts a month</li><li>Stories weekly</li><li>Scheduling + publishing</li><li>Quarterly report</li></ul><a class="btn btn--ghost" href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Choose Spotlight</a></div>
-      <div class="tier"><span class="k">Building momentum</span><span class="t">Signature</span><span class="per" style="margin-top:18px">Priced per property</span><ul><li>Property + lifestyle shoot quarterly</li><li>4 reels + 15 posts a month</li><li>1 influencer clip a month</li><li>Community &amp; DM management</li><li>Monthly report</li></ul><a class="btn btn--ghost" href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Choose Signature</a></div>
-      <div class="tier tier--hi"><span class="k">While you’re leasing up</span><span class="t">The Occupancy Engine™</span><span class="per" style="margin-top:18px">Priced per property</span><ul><li>Monthly shoot days</li><li>8 reels + 30 posts — daily presence</li><li>2–4 influencer clips a month</li><li>Same-day community &amp; DMs</li><li>Priority national scheduling</li></ul><a class="btn" href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Choose the Engine</a></div>
+      <div class="tier"><span class="k">Get in the game</span><span class="t">Essentials</span><span class="per" style="margin-top:18px">Priced per property</span><ul><li>1 shoot day per quarter</li><li>2 reels a month</li><li>4 static posts a month</li><li>Scheduling + publishing</li><li>Quarterly report</li></ul><a class="btn btn- -ghost" href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Choose Essentials</a></div>
+      <div class="tier"><span class="k">Stabilized &amp; steady</span><span class="t">Spotlight</span><span class="per" style="margin-top:18px">Priced per property</span><ul><li>1 shoot day per quarter</li><li>1 reel + 8 posts a month</li><li>Stories weekly</li><li>Scheduling + publishing</li><li>Quarterly report</li></ul><a class="btn btn- -ghost" href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Choose Spotlight</a></div>
+      <div class="tier"><span class="k">Building momentum</span><span class="t">Signature</span><span class="per" style="margin-top:18px">Priced per property</span><ul><li>Property + lifestyle shoot quarterly</li><li>4 reels + 15 posts a month</li><li>1 influencer clip a month</li><li>Community &amp; DM management</li><li>Monthly report</li></ul><a class="btn btn- -ghost" href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Choose Signature</a></div>
+      <div class="tier tier- -hi"><span class="k">While you’re leasing up</span><span class="t">The Occupancy Engine™</span><span class="per" style="margin-top:18px">Priced per property</span><ul><li>Monthly shoot days</li><li>8 reels + 30 posts — daily presence</li><li>2–4 influencer clips a month</li><li>Same-day community &amp; DMs</li><li>Priority national scheduling</li></ul><a class="btn" href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Choose the Engine</a></div>
     </div>
     <div class="rate" style="margin-top:34px">
       <div class="rate__r"><span class="rate__n">Reels Program</span><span class="rate__d">For teams that post themselves. Two to three finished reels per property, every month.</span><span class="rate__p"><a href="#m-reels" style="border-bottom:1px solid">See it →</a></span></div>
-      <div class="rate__r"><span class="rate__n">Start with a pilot</span><span class="rate__d">Three to five communities in one market. Prove it on your properties, then roll out.</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-dark)">On the call</span></div>
-      <div class="rate__r"><span class="rate__n">Add ads to any tier</span><span class="rate__d">We build, launch and manage every campaign. Your ad account, your budget, lead notifications and a live dashboard.</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-dark)">On the call</span></div>
+      <div class="rate__r"><span class="rate__n">Start with a pilot</span><span class="rate__d">Three to five communities in one market. Prove it on your properties, then roll out.</span><span class="rate__p" style="font-family:var(- -body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(- -muted-dark)">On the call</span></div>
+      <div class="rate__r"><span class="rate__n">Add ads to any tier</span><span class="rate__d">We build, launch and manage every campaign. Your ad account, your budget, lead notifications and a live dashboard.</span><span class="rate__p" style="font-family:var(- -body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(- -muted-dark)">On the call</span></div>
       <div class="rate__r"><span class="rate__n">Need a full lease-up?</span><span class="rate__d">The Lease-Up Sprint — the whole marketing operation for one building, with two guarantees.</span><span class="rate__p"><a href="/#o-offer" style="border-bottom:1px solid">See it →</a></span></div>
     </div>
   </div>
 </section>
-<section class="section section--dark" id="m-reels" aria-label="Reels Program">
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "We make the reels. You post them. (Reels Program; now a row in Pricing)"
+<section class="section section- -dark" id="m-reels" aria-label="Reels Program">
 <div class="sec"><div class="head"><p class="eyebrow">Reels Program · your team posts</p><h2 class="title">We make the reels. <span class="i">You post them.</span></h2><p class=lead>Already have a social team? Keep it. We deliver two to three finished reels per property, every month. Vertical, text on screen, ready for Instagram Reels and TikTok. Real people, real footage.</p></div>
-    <div class="steps steps--3"><div><span class="n">01</span><h3 class="t">Community reel</h3><p>Vertical drone of the building, the amenities and the skyline.</p></div><div><span class="n">02</span><h3 class="t">Neighborhood reel</h3><p>The coffee, dining, parks and transit nearby, with your leasing team on camera.</p></div><div><span class="n">03</span><h3 class="t">UGC-style reel</h3><p>A POV tour or a day in the life, filmed with your team.</p></div></div>
+    <div class="steps steps- -3"><div><span class="n">01</span><h3 class="t">Community reel</h3><p>Vertical drone of the building, the amenities and the skyline.</p></div><div><span class="n">02</span><h3 class="t">Neighborhood reel</h3><p>The coffee, dining, parks and transit nearby, with your leasing team on camera.</p></div><div><span class="n">03</span><h3 class="t">UGC-style reel</h3><p>A POV tour or a day in the life, filmed with your team.</p></div></div>
     <div style="margin-top:34px"><a class="btn" href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Book a portfolio call</a></div>
   </div>
 </section>
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "The media team that never makes you wait. (brokers sub-page opener)"
 <section class="phero" id="brokers" aria-label="investment-sales">
   <div class="phero__media" style="background-image:url('/img/26e3f99057d5ea.jpg');background-position:center"></div>
   <div class="phero__scrim"></div>
@@ -1651,9 +1736,10 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     <p class="phero__eyebrow"><span class="secno">12</span>For investment sales &amp; capital markets</p>
     <h2 class="phero__title">The media team that never <span class="i">makes you wait.</span></h2>
     <p class="phero__sub">Call us and you’ll never hear “we’re booked” or “let me check the schedule.” We take the order, lock the date, and get your listing to market.</p>
-    <div class="phero__cta"><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener" class="btn btn--lg">Book a listing shoot <span class="ar">→</span></a><a href="#b-rates" class="btn btn--ghost btn--lg">See the rate card</a></div>
+    <div class="phero__cta"><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener" class="btn btn- -lg">Book a listing shoot <span class="ar">→</span></a><a href="#b-rates" class="btn btn- -ghost btn- -lg">See the rate card</a></div>
   </div>
 </section>
+-->
 <!-- v2.2 Jay 12/17: consolidated, was section 45 (broker problem, duplicate of Why we are different)
 <section class="section" id="b-problem" aria-label="The problem">
 <div class="sec"><div class="head"><p class="eyebrow">The problem</p><h2 class="title">You won the exclusive. <span class="i">Now you wait.</span></h2><p class=lead>The listing agreement is signed and the seller expects the OM. And the whole launch is sitting on a photographer who’s booked out two weeks.</p></div>
@@ -1661,32 +1747,69 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
   </div>
 </section>
 -->
-<section class="section section--dark" id="b-why" aria-label="Why we are different">
+<!-- v2.3 Jay 12/17: consolidated out, was "We’re always here. Never “we’re booked.” (brokers stat band + us vs them)"
+<section class="section section- -dark" id="b-why" aria-label="Why we are different">
 <div class="sec"><div class="head"><p class="eyebrow">Why we’re different</p><h2 class="title">We’re always here. <span class="i">Never “we’re booked.”</span></h2><p class=lead>Eleven years shooting commercial real estate. When you call, we don’t say we’re busy. We take the order and get it scheduled — no back-and-forth, no time delay.</p></div>
-    <div class="stats" style="background:var(--line-dark);border-color:var(--line-dark)">
-      <div style="background:var(--ink)"><b style="color:var(--paper)">1,500+</b><span style="color:var(--muted-dark)">Deals shot</span></div>
-      <div style="background:var(--ink)"><b style="color:var(--paper)">353</b><span style="color:var(--muted-dark)">With Newmark alone</span></div>
-      <div style="background:var(--ink)"><b style="color:var(--paper)">48h</b><span style="color:var(--muted-dark)">Crew on site</span></div>
-      <div style="background:var(--ink)"><b style="color:var(--paper)">11 yrs</b><span style="color:var(--muted-dark)">In business</span></div>
+    <div class="stats" style="background:var(- -line-dark);border-color:var(- -line-dark)">
+      <div style="background:var(- -ink)"><b style="color:var(- -paper)">1,500+</b><span style="color:var(- -muted-dark)">Deals shot</span></div>
+      <div style="background:var(- -ink)"><b style="color:var(- -paper)">353</b><span style="color:var(- -muted-dark)">With Newmark alone</span></div>
+      <div style="background:var(- -ink)"><b style="color:var(- -paper)">48h</b><span style="color:var(- -muted-dark)">Crew on site</span></div>
+      <div style="background:var(- -ink)"><b style="color:var(- -paper)">11 yrs</b><span style="color:var(- -muted-dark)">In business</span></div>
     </div>
     <div class="pn"><p class="eyebrow" style="margin:18px 0 6px">Us vs. the usual shooter</p><div class="pn__r"><span class="pn__p">Their shooter shows up with an address.</span><span class="pn__a">Ours shows up with a checklist, locked settings and three drone levels.</span></div><div class="pn__r"><span class="pn__p">They say “a few days.”</span><span class="pn__a">We put the delivery date in writing when you book.</span></div><div class="pn__r"><span class="pn__p">They’re a local photographer.</span><span class="pn__a">We’re a national crew network — every major U.S. market, one standard.</span></div><div class="pn__r"><span class="pn__p">They hand you files.</span><span class="pn__a">We hand you an OM-ready package: stills, aerials, twilight, video and graphics.</span></div></div>
   </div>
 </section>
+-->
+<!-- v2.3 Jay 12/17: consolidated out, was "Book it. Shoot it. Launch it. (brokers how it works)"
 <section class="section" id="b-how" aria-label="How it works">
 <div class="sec"><div class="head"><p class="eyebrow">How it works</p><h2 class="title">Book it. Shoot it. <span class="i">Launch it.</span></h2><p class=lead>Roughly four days from order to delivery, every time.</p></div>
-    <div class="steps steps--3"><div><span class="n">01</span><h3 class="t">Book</h3><p>Order goes in by call, text or calendar. The delivery date is confirmed in writing.</p></div><div><span class="n">02</span><h3 class="t">Shoot</h3><p>Crew on site within 2 days, anywhere in the country. We handle access and scheduling with your contact.</p></div><div><span class="n">03</span><h3 class="t">Deliver</h3><p>Photos back in 48 hours, video in 48–72, in a folder ready to drop into the OM.</p></div></div>
+    <div class="steps steps- -3"><div><span class="n">01</span><h3 class="t">Book</h3><p>Order goes in by call, text or calendar. The delivery date is confirmed in writing.</p></div><div><span class="n">02</span><h3 class="t">Shoot</h3><p>Crew on site within 2 days, anywhere in the country. We handle access and scheduling with your contact.</p></div><div><span class="n">03</span><h3 class="t">Deliver</h3><p>Photos back in 48 hours, video in 48–72, in a folder ready to drop into the OM.</p></div></div>
     <div class="val"><div><span class="k">Dream outcome</span><div class="v">OM out on time</div><p>The date you promised the seller — kept.</p></div><div><span class="k">Likelihood</span><div class="v">1,500+ deals</div><p>Same crew, same checklist, same bar on every listing.</p></div><div><span class="k">Time</span><div class="v">≈ 4 days</div><p>Order to delivery. Rush available.</p></div><div><span class="k">Your effort</span><div class="v">One call</div><p>Send the address and a contact. We do the rest.</p></div></div>
   </div>
 </section>
-<section class="section section--paper2" id="b-rates" aria-label="Rate card">
+-->
+<section class="section section--paper2" id="pricing" aria-label="Pricing">
+<div class="sec"><div class="head"><p class="eyebrow"><span class="secno">10</span>Pricing</p><h2 class="title">One team. <span class="i">Straight numbers.</span></h2><p class=lead>We don’t price like a vendor, because we don’t work like one. Programs are quoted on the call; single shoots are priced straight, per property. Ad spend is always funded by you and never marked up.</p></div>
+    <p class="eyebrow" id="o-offer" style="margin-top:44px">Owners &amp; developers · leasing</p>
+    <div class="rate" id="offer-sprint" style="margin-top:6px">
+      <div class="rate__r"><span class="rate__n">The Lease-Up Audit</span><span class="rate__d">Full teardown of what’s running now, where the spend is leaking, a written 90-day plan and one working session with your team. Credited in full against the Sprint.</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Start here</span></div>
+      <div class="rate__r"><span class="rate__n">The Lease-Up Sprint</span><span class="rate__d">Everything for one building: pre-delivery launch, monthly shoot days, daily social, paid ads swapped same day, the lead-to-lease funnel and dashboard, leasing-team training and the Capital Cut film. One monthly fee, 90-day minimum. <strong>Attention Guarantee:</strong> 250,000+ local impressions and 1,000+ tour-page clicks in your first 60 days, or the next month is free. <strong>Pace Guarantee:</strong> launch 60+ days before delivery and be ahead of your absorption plan by day 90, or we work free until you are.</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Per building</span></div>
+      <div id="offer-occupancy"></div>
+      <div class="rate__r"><span class="rate__n">The Occupancy Program</span><span class="rate__d">Already leased up. Fresh content every month, social running, and ads aimed only at the units that are open — fewer days vacant, fewer concessions.</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Per property</span></div>
+      <div class="rate__r"><span class="rate__n">Portfolio programs</span><span class="rate__d">Three or more buildings, staggered by phase so they aren’t competing for the same crews and dollars. One dashboard for the whole book.</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">On the call</span></div>
+    </div>
+    <p class="eyebrow" id="m-tiers" style="margin-top:44px">Property managers · social, per property</p>
+    <div class="rate" style="margin-top:6px">
+      <div class="rate__r"><span class="rate__n">Essentials</span><span class="rate__d">1 shoot day per quarter, 2 reels and 4 static posts a month, scheduling and publishing, quarterly report.</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Per property</span></div>
+      <div class="rate__r"><span class="rate__n">Spotlight</span><span class="rate__d">1 shoot day per quarter, 1 reel and 8 posts a month, weekly stories, scheduling and publishing, quarterly report.</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Per property</span></div>
+      <div class="rate__r"><span class="rate__n">Signature</span><span class="rate__d">Property and lifestyle shoot quarterly, 4 reels and 15 posts a month, 1 influencer clip a month, community and DM management, monthly report.</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Per property</span></div>
+      <div class="rate__r"><span class="rate__n">The Occupancy Engine™</span><span class="rate__d">While you’re leasing up: monthly shoot days, 8 reels and 30 posts a month, 2–4 influencer clips, same-day community and DMs, priority national scheduling.</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Per property</span></div>
+      <div class="rate__r"><span class="rate__n"><span id="m-reels"></span>Reels Program</span><span class="rate__d">For teams that post themselves. Two to three finished reels per property, every month. Start with a pilot of three to five communities in one market.</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">On the call</span></div>
+    </div>
+    <p class="eyebrow" id="b-rates" style="margin-top:44px">Investment sales · the rate card</p>
+    <div class="rate" style="margin-top:6px">
+      <div class="rate__r"><span class="rate__n">Property Photography</span><span class="rate__d">75+ photos, drone + DSLR, ground and aerial</span><span class="rate__p">$2,500 / property</span></div>
+      <div class="rate__r"><span class="rate__n">360 Drone Package</span><span class="rate__d">Full aerial coverage of the property and site</span><span class="rate__p">$1,500 / property</span></div>
+      <div class="rate__r"><span class="rate__n">Property Video</span><span class="rate__d">Full property walkthrough and lifestyle edit</span><span class="rate__p">$4,500 / property</span></div>
+      <div class="rate__r"><span class="rate__n">Photo + Video Bundle</span><span class="rate__d">Photography and video shot together, one visit</span><span class="rate__p">$6,500 / property</span></div>
+      <div class="rate__r"><span class="rate__n">Property Video Select</span><span class="rate__d">Photo + video bundle plus two on-camera models</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">On the call</span></div>
+      <div class="rate__r"><span class="rate__n">Developer Asset Profile Video</span><span class="rate__d">Investor- and LP-facing asset overview</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">On the call</span></div>
+      <div class="rate__r"><span class="rate__n">Pre-construction</span><span class="rate__d">3D renderings, virtual staging, location and market maps, twilight and aerial series — for when there’s nothing to shoot yet</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Per scope</span></div>
+    </div>
+    <p class="cs__note">Roughly four days from order to delivery. Send the plans or the site plan and we’ll turn around a number the same day. New broker relationships get next-morning delivery on their first three shoots.</p>
+    <div style="margin-top:30px"><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener" class="btn">Book a call <span class="ar">→</span></a></div>
+  </div>
+</section>
+<!-- v2.3 Jay 12/17: consolidated out, was "No packages. No runaround. (rate card; every price now in Pricing)"
+<section class="section section- -paper2" id="b-rates" aria-label="Rate card">
 <div class="sec"><div class="head"><p class="eyebrow">The rate card</p><h2 class="title">No packages. <span class="i">No runaround.</span></h2><p class=lead>Book a single shoot, priced straight — the same rate card for every listing and every broker. Prices are per property.</p></div>
     <div class="rate">
       <div class="rate__r"><span class="rate__n">Property Photography</span><span class="rate__d">75+ photos, drone + DSLR, ground and aerial</span><span class="rate__p">$2,500 / property</span></div>
       <div class="rate__r"><span class="rate__n">360 Drone Package</span><span class="rate__d">Full aerial coverage of the property and site</span><span class="rate__p">$1,500 / property</span></div>
       <div class="rate__r"><span class="rate__n">Property Video</span><span class="rate__d">Full property walkthrough and lifestyle edit</span><span class="rate__p">$4,500 / property</span></div>
       <div class="rate__r"><span class="rate__n">Photo + Video Bundle</span><span class="rate__d">Photography and video shot together, one visit</span><span class="rate__p">$6,500 / property</span></div>
-      <div class="rate__r"><span class="rate__n">Property Video Select</span><span class="rate__d">Photo + video bundle plus two on-camera models</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-dark)">On the call</span></div>
-      <div class="rate__r"><span class="rate__n">Developer Asset Profile Video</span><span class="rate__d">Investor- and LP-facing asset overview</span><span class="rate__p" style="font-family:var(--body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-dark)">On the call</span></div>
+      <div class="rate__r"><span class="rate__n">Property Video Select</span><span class="rate__d">Photo + video bundle plus two on-camera models</span><span class="rate__p" style="font-family:var(- -body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(- -muted-dark)">On the call</span></div>
+      <div class="rate__r"><span class="rate__n">Developer Asset Profile Video</span><span class="rate__d">Investor- and LP-facing asset overview</span><span class="rate__p" style="font-family:var(- -body);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(- -muted-dark)">On the call</span></div>
     </div>
     <p class="eyebrow" style="margin-top:50px">When there’s nothing to shoot yet</p>
     <div class="rate" style="margin-top:6px">
@@ -1698,6 +1821,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     <p class="lead" style="margin-top:24px">Send the plans or the site plan and we’ll turn around a number the same day. New broker relationships get next-morning delivery on their first three shoots.</p>
   </div>
 </section>
+-->
 <!-- v2.2 Jay 12/17: consolidated, was section 49 (how to hire us, same three contact routes are in the final call block)
 <section class="section section- -dark" id="b-hire" aria-label="How to hire us">
 <div class="sec"><div class="head"><p class="eyebrow">How to hire us</p><h2 class="title">Three ways. <span class="i">All answered today.</span></h2><p class=lead>Send the address, the access contact and the date the OM needs to go out. That’s everything we need.</p></div>
@@ -1712,7 +1836,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
 <section class="section founder" id="founder" aria-label="A word from the founder">
   <div class="container">
     <div class="founder__inner">
-      <p class="eyebrow eyebrow--center reveal"><span class="secno">13</span>A word from the founder</p>
+      <p class="eyebrow eyebrow--center reveal"><span class="secno">11</span>A word from the founder</p>
       <p class="founder__pull" id="founderPull">We built THOMAS to be the answer — one team, one roof, one machine working to fill your building.</p>
       <p class="founder__body reveal">I’ve sat in rooms where a developer showed me 40% occupancy at month eight — three agencies, two ILS subscriptions, a drone package and a social retainer, all pointing at each other while the building bled. We built THOMAS so that never has to be you: one team that shoots it, posts it, runs the ads and owns the number.</p>
       <p class="founder__sign reveal">— James Thomas, Founder</p>
@@ -1720,14 +1844,16 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
   </div>
 </section>
 <section class="section" id="faq" aria-label="FAQ">
-<div class="sec sec--narrow"><div class="head center"><p class="eyebrow eyebrow--center"><span class="secno">14</span>Questions we get on every first call</p><h2 class="title">Straight <span class="i">answers.</span></h2></div>
-    <div style="margin-top:34px"><div class="dk__qa"><div><div class="dk__q">What does THOMAS do?</div><div class="dk__a">We lease buildings. We shoot the photo and video, run the social media, run the paid ads and build the funnel that sends renters to your leasing team — one team, nationwide.</div></div><div><div class="dk__q">Who owns the content and accounts?</div><div class="dk__a">You do. Every photo, video, handle, ad account and lead is yours. If we ever part ways, nothing gets taken back.</div></div><div><div class="dk__q">How fast do you start?</div><div class="dk__a">Crews are scheduled nationally within 24–48 hours. Photos back in 24–48 hours, video in 48–72. Social can be live the first week.</div></div><div><div class="dk__q">How does ad spend work?</div><div class="dk__a">It stays in your own ad account, funded by you, fully visible, never marked up. We run it.</div></div><div><div class="dk__q">Do you work outside Florida?</div><div class="dk__a">Every major U.S. market and all fifty states. Home base is South Florida; the crew network is national.</div></div><div><div class="dk__q">Can you run a whole portfolio?</div><div class="dk__a">Yes. Properties are staggered by phase so they don’t compete for the same crews and dollars, and pricing drops at volume.</div></div><div><div class="dk__q">Do you only do full programs?</div><div class="dk__a">No. Book a single listing shoot, a brand, a website, a 3D rendering or a consult. Start anywhere.</div></div><div><div class="dk__q">“We’re not Class A — does this apply to us?”</div><div class="dk__a">Grove Central included workforce and co-living units. Same playbook, same result. A renter forms an opinion on their phone in four seconds at every price point.</div></div><div><div class="dk__q">“Our management company already does this.”</div><div class="dk__a">They do a version of it, alongside a hundred other duties, usually through outside vendors. We don’t replace them — we hand them a building that’s already generating demand.</div></div><div><div class="dk__q">“Social media has never worked for us.”</div><div class="dk__a">Agreed — run the usual way, it doesn’t. Posting on a calendar with no content engine and no ads behind it was never going to lease a unit.</div></div><div><div class="dk__q">“We don’t have the budget for this.”</div><div class="dk__a">You already have one. It’s going to listing sites, vendors and concessions right now. This is a reallocation, not an addition.</div></div><div><div class="dk__q">“Is this only about renters?”</div><div class="dk__a">No. The same footage raises money against the building. LPs and lenders form an impression of how you operate long before they read the deck.</div></div><div><div class="dk__q">“What do you actually do differently?”</div><div class="dk__a">Speed and ownership. One team shoots it, posts it and runs the ads — so a change happens the same day, and one team owns the number.</div></div></div></div></div>
+<div class="sec sec--narrow"><div class="head center"><p class="eyebrow eyebrow--center"><span class="secno">12</span>Questions we get on every first call</p><h2 class="title">Straight <span class="i">answers.</span></h2></div>
+    <div style="margin-top:34px"><div class="dk__qa"><div><div class="dk__q">What does THOMAS do?</div><div class="dk__a">We lease buildings. We shoot the photo and video, run the social media, run the paid ads and build the funnel that sends renters to your leasing team — one team, nationwide.</div></div><div><div class="dk__q">Who owns the content and accounts?</div><div class="dk__a">You do. Every photo, video, handle, ad account and lead is yours. If we ever part ways, nothing gets taken back.</div></div><div><div class="dk__q">How fast do you start?</div><div class="dk__a">Crews are scheduled nationally within 24–48 hours. Photos back in 24–48 hours, video in 48–72. Social can be live the first week.</div></div><div><div class="dk__q">Do you work outside Florida?</div><div class="dk__a">Every major U.S. market and all fifty states. Home base is South Florida; the crew network is national.</div></div><div><div class="dk__q">Can you run a whole portfolio?</div><div class="dk__a">Yes. Properties are staggered by phase so they don’t compete for the same crews and dollars, and pricing drops at volume.</div></div><div><div class="dk__q">Do you only do full programs?</div><div class="dk__a">No. Book a single listing shoot, a brand, a website, a 3D rendering or a consult. Start anywhere.</div></div><!-- v2.3 Jay 12/17: consolidated out, was FAQ questions beyond the first six
+<div><div class="dk__q">How does ad spend work?</div><div class="dk__a">It stays in your own ad account, funded by you, fully visible, never marked up. We run it.</div></div><div><div class="dk__q">“We’re not Class A — does this apply to us?”</div><div class="dk__a">Grove Central included workforce and co-living units. Same playbook, same result. A renter forms an opinion on their phone in four seconds at every price point.</div></div><div><div class="dk__q">“Our management company already does this.”</div><div class="dk__a">They do a version of it, alongside a hundred other duties, usually through outside vendors. We don’t replace them — we hand them a building that’s already generating demand.</div></div><div><div class="dk__q">“Social media has never worked for us.”</div><div class="dk__a">Agreed — run the usual way, it doesn’t. Posting on a calendar with no content engine and no ads behind it was never going to lease a unit.</div></div><div><div class="dk__q">“We don’t have the budget for this.”</div><div class="dk__a">You already have one. It’s going to listing sites, vendors and concessions right now. This is a reallocation, not an addition.</div></div><div><div class="dk__q">“Is this only about renters?”</div><div class="dk__a">No. The same footage raises money against the building. LPs and lenders form an impression of how you operate long before they read the deck.</div></div><div><div class="dk__q">“What do you actually do differently?”</div><div class="dk__a">Speed and ownership. One team shoots it, posts it and runs the ads — so a change happens the same day, and one team owns the number.</div></div>
+--></div></div></div>
 </section>
 <section class="cta" id="close" aria-label="Book a call">
   <div class="cta__bg" style="background-image:url('/img/a25c5d4f3b70b2.jpg')"></div>
   <div class="cta__scrim"></div>
   <div class="cta__inner">
-    <p class="eyebrow"><span class="secno">15</span>Not an agency. The whole marketing operation.</p>
+    <p class="eyebrow"><span class="secno">13</span>Not an agency. The whole marketing operation.</p>
     <h2 class="cta__title">What do you have in lease-up <span class="i">right now?</span></h2>
     <p class="cta__sub">That’s the only question that matters. If the answer is something, this should be live before the doors open — not after.</p>
     <div class="cta__actions"><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener" class="btn btn--lg">Book a lease-up audit <span class="ar">→</span></a><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener" class="btn btn--lg btn--ghost">Schedule a shoot <span class="ar">→</span></a></div>
@@ -1760,7 +1886,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
       </div>
     </div>
     <div class="footer__bottom">
-      <span>© <span id="year">2026</span> 35 Collective LLC d/b/a Thomas Productions. All rights reserved. · v2.2</span>
+      <span>© <span id="year">2026</span> 35 Collective LLC d/b/a Thomas Productions. All rights reserved. · v2.3</span>
       <span class="i">We fill buildings. Nationwide since 2015.</span>
     </div>
   </div>
@@ -1864,6 +1990,14 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
 #ts-root .bc__ax2{display:flex;justify-content:space-between}#ts-root .bc__ax b{font-weight:500}
 #ts-root .bc__n{font-size:.82rem;line-height:1.55;color:var(--muted-dark);max-width:52ch;margin:0}
 @media(max-width:700px){#ts-root .bc__r{grid-template-columns:1fr;grid-template-areas:"k" "t" "v"}#ts-root .bc__ax{grid-template-columns:1fr}#ts-root .bc__ax span:first-child{display:none}}
+#ts-root .cs--one{display:block}
+#ts-root .cs--one .cs__c{display:grid;grid-template-columns:1fr 1fr;max-width:1000px;margin:0 auto}
+#ts-root .cs--one .cs__img{aspect-ratio:auto;min-height:300px}
+@media(max-width:760px){#ts-root .cs--one .cs__c{grid-template-columns:1fr}#ts-root .cs--one .cs__img{aspect-ratio:16/10;min-height:0}}
+#ts-root .pf__nums b{white-space:nowrap}
+#ts-root .cs--one .tlink{color:var(--ink);border-color:var(--ink)}
+#ts-root .section--paper2 .rate__p{color:var(--ink)}
+@media(min-width:701px){#ts-root #pricing .rate__r{grid-template-columns:1.1fr 2.3fr 200px}#ts-root #pricing .rate__p{text-align:right}}
 </style>
 <script>(function(){var vs=document.querySelectorAll('.rl__v');if(!vs.length)return;var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function pl(v){var p=v.play&&v.play();p&&p.catch&&p.catch(function(){})}
