@@ -12,7 +12,7 @@
 <style>*,*::before,*::after{box-sizing:border-box}html,body{margin:0;padding:0;background:#f6f5f1}img{max-width:100%}#ts-root{background-color:#f6f5f1}@media (max-width:768px){#ts-root .hero{height:auto!important}#ts-root .hero__inner{padding-top:96px!important}}@media (min-width:769px){#ts-root .hero__inner{padding-top:clamp(0px,calc(880px - 100vh),104px)!important}}</style>
 <style>.tv-ver{position:fixed;top:4px;right:6px;z-index:500;pointer-events:none;font:500 9px/1 "Epilogue",system-ui,-apple-system,sans-serif;letter-spacing:.1em;color:#8c8c86;opacity:.85;-webkit-user-select:none;user-select:none}@media print{.tv-ver{display:none}}</style>
 </head><body>
-<div class="tv-ver" aria-hidden="true">v1.2.1</div>
+<div class="tv-ver" aria-hidden="true">v1.3</div>
 <!-- THOMAS® — THOMAS® — Multifamily Marketing, Social Media & Lease-Up Ads — Squarespace Code Block · generated 2026-09-13 -->
 <style>
 
@@ -724,6 +724,17 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
 #ts-root .feat__txt li{padding:12px 0;border-top:1px solid var(--line-dark);font-size:.98rem;color:rgba(246,245,241,.85)}
 #ts-root .feat__txt li:last-child{border-bottom:1px solid var(--line-dark)}
 @media(max-width:820px){#ts-root .feat__in{grid-template-columns:1fr}#ts-root .feat--rev .feat__img{order:0}#ts-root .feat__img img{max-height:70vh}}
+#ts-root .fgrid{background:var(--ink);color:var(--cream);padding:0 0 clamp(70px,9vw,130px)}
+#ts-root .fgrid__in{max-width:var(--maxw);margin:0 auto;padding:0 clamp(22px,5vw,72px)}
+#ts-root .fgrid__head{display:flex;justify-content:space-between;align-items:flex-end;gap:clamp(20px,4vw,64px);border-top:1px solid var(--line-dark);padding-top:clamp(32px,4.5vw,56px);margin-bottom:clamp(26px,3.4vw,44px)}
+#ts-root .fgrid__head .eyebrow{color:var(--muted-dark)}#ts-root .fgrid__head .title{color:var(--paper);font-size:clamp(1.9rem,4.2vw,3.4rem)}#ts-root .fgrid__head .lead{color:var(--muted-dark-2);max-width:38ch;margin:0 0 6px}
+#ts-root .fgrid__row{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,24px);margin:0;padding:0}
+#ts-root .fgrid__c{margin:0;border:1px solid var(--line-dark);padding:clamp(7px,.8vw,11px);background:rgba(246,245,241,.02)}
+#ts-root .fgrid__c img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+#ts-root .fgrid__c figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 2px 4px;font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:rgba(246,245,241,.78)}
+#ts-root .fgrid__c figcaption span:first-child{color:var(--muted-dark)}
+@media(max-width:1000px){#ts-root .fgrid__row{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){#ts-root .fgrid__head{display:block}#ts-root .fgrid__head .lead{margin-top:16px}#ts-root .fgrid__row{display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;gap:12px;margin:0 calc(-1*clamp(22px,5vw,72px));padding:0 clamp(22px,5vw,72px) 4px;scrollbar-width:none}#ts-root .fgrid__row::-webkit-scrollbar{display:none}#ts-root .fgrid__c{flex:0 0 80%;scroll-snap-align:center}}
 #ts-root .featx{background:#0c0c0c;line-height:0}#ts-root .featx img{display:block;width:100%;height:auto}
 
 /* doors (audience router) */
@@ -1030,6 +1041,17 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
     <div class="feat__txt"><p class="eyebrow">One system</p><h2 class="title">Social, ads and your leasing dashboard. <span class="i">One screen.</span></h2><p class="lead">The feed renters judge you on, the ads that put it in front of them, and the dashboard that shows you every lead — built and run by the same team, so a fix happens the same day.</p><ul><li>Your building’s feed, posted daily</li><li>Ads cut from footage we already own</li><li>Every lead to your phone in seconds</li><li>Live reporting you can check anytime</li></ul></div>
   </div>
 </section>
+<section class="fgrid" id="feeds" aria-label="Social media feeds from our work">
+  <div class="fgrid__in">
+    <div class="fgrid__head"><div><p class="eyebrow">The feeds</p><h2 class="title">The feed renters <span class="i">judge you on.</span></h2></div><p class="lead">Building feeds from our social work. Planned, shot, designed and posted by one team.</p></div>
+    <div class="fgrid__row">
+      <figure class="fgrid__c"><img src="/assets/social/feed-grove-central.jpg" alt="Instagram feed grid for Grove Central" width="900" height="900" loading="lazy" decoding="async"><figcaption><span>01</span><span>Grove Central</span></figcaption></figure>
+      <figure class="fgrid__c"><img src="/assets/social/feed-metro-edgewater.jpg" alt="Instagram feed grid for Metro Edgewater" width="900" height="900" loading="lazy" decoding="async"><figcaption><span>02</span><span>Metro Edgewater</span></figcaption></figure>
+      <figure class="fgrid__c"><img src="/assets/social/feed-02.jpg" alt="Instagram feed grid for an apartment community" width="900" height="900" loading="lazy" decoding="async"><figcaption><span>03</span><span>Community feed</span></figcaption></figure>
+      <figure class="fgrid__c"><img src="/assets/social/feed-03.jpg" alt="Instagram feed grid for an apartment community" width="900" height="900" loading="lazy" decoding="async"><figcaption><span>04</span><span>Community feed</span></figcaption></figure>
+    </div>
+  </div>
+</section>
 <section class="section section--dark" id="offer-summary" aria-label="The offer">
 <div class="sec"><div class="head"><p class="eyebrow">The offer</p><h2 class="title">Two ways to <span class="i">fill a building.</span></h2><p class=lead>Whether you’re opening the doors or keeping them full, one team runs the whole thing — and puts the result in writing.</p></div>
     <div class="doors">
@@ -1156,7 +1178,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit;color:inhe
       </div>
     </div>
     <div class="footer__bottom">
-      <span>© <span id="year">2026</span> 35 Collective LLC d/b/a Thomas Productions. All rights reserved. · v1.2.1</span>
+      <span>© <span id="year">2026</span> 35 Collective LLC d/b/a Thomas Productions. All rights reserved. · v1.3</span>
       <span class="i">We fill buildings. Nationwide since 2015.</span>
     </div>
   </div>
