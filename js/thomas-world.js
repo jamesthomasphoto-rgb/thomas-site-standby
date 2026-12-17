@@ -206,25 +206,25 @@
   /* ---------- the Miami section ---------- */
   function scene() {
     var stage = document.getElementById('twStage'); if (!stage) return;
-    var cv = stage.querySelector('canvas'), info = stage.querySelector('.tw__info'), room = stage.querySelector('.tw__room'), rimg = room.querySelector('img'), rcap = room.querySelector('.tw__roomname'), chips = document.getElementById('twChips'), hint = stage.querySelector('.tw__hint');
+    var cv = stage.querySelector('canvas'), info = stage.querySelector('.mia__info'), room = stage.querySelector('.mia__room'), rimg = room.querySelector('img'), rcap = room.querySelector('.mia__roomname'), chips = document.getElementById('twChips'), hint = stage.querySelector('.mia__hint');
     var w = new World(cv, { zoom: RM ? 1 : 0 }), vis = false, raf = 0, last = 0, cur = null, ri = -1, idleAt = 0, ti = 0, tAt = 0, started = false;
-    stage.classList.add('tw--on');
+    stage.classList.add('mia--on');
     function byKey(k) { for (var i = 0; i < NAMED.length; i++) if (NAMED[i].key === k) return NAMED[i]; return null; }
     function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
     function chipState(k) { var bs = chips.querySelectorAll('button'); for (var i = 0; i < bs.length; i++) bs[i].setAttribute('aria-pressed', bs[i].getAttribute('data-k') === k ? 'true' : 'false'); }
     function go(k) {
       closeRoom(); cur = k;
-      if (k === 'globe') { w.st.zg = 0; w.st.sel = null; w.st.off = 0; info.innerHTML = '<span class="tw__sub">Nationwide since 2015</span><strong class="tw__name">Home base: Miami</strong>'; }
-      else if (k === 'miami' || !byKey(k)) { cur = 'miami'; w.st.zg = 1; w.st.sel = null; w.goal.tx = -1.3; w.goal.tz = 1.7; w.goal.ty = 0; w.goal.k = 0.95; w.goal.pitch = 30 * RAD; w.goal.rate = 0.05; info.innerHTML = '<span class="tw__sub">Miami, Florida</span><strong class="tw__name">Pick a building</strong>'; }
+      if (k === 'globe') { w.st.zg = 0; w.st.sel = null; w.st.off = 0; info.innerHTML = '<span class="mia__sub">Nationwide since 2015</span><strong class="mia__name">Home base: Miami</strong>'; }
+      else if (k === 'miami' || !byKey(k)) { cur = 'miami'; w.st.zg = 1; w.st.sel = null; w.goal.tx = -1.3; w.goal.tz = 1.7; w.goal.ty = 0; w.goal.k = 0.95; w.goal.pitch = 30 * RAD; w.goal.rate = 0.05; info.innerHTML = '<span class="mia__sub">Miami, Florida</span><strong class="mia__name">Pick a building</strong>'; }
       else { var b = byKey(k); w.st.zg = 1; w.st.sel = k; w.goal.tx = b.x; w.goal.tz = b.z; w.goal.ty = b.h * 0.42; w.goal.k = w.kFor(b); w.goal.pitch = 21 * RAD; w.goal.rate = 0.2;
-        var h = '<span class="tw__sub">' + esc(b.sub) + ' \u00b7 Miami</span><strong class="tw__name">' + esc(b.name) + '</strong>';
-        if (b.note) h += '<span class="tw__note">' + esc(b.note) + '</span>';
-        if (b.rooms.length) { h += '<span class="tw__rooms">'; for (var i = 0; i < b.rooms.length; i++) h += '<button type="button" data-r="' + i + '">' + esc(b.rooms[i][0]) + '</button>'; h += '</span>'; }
+        var h = '<span class="mia__sub">' + esc(b.sub) + ' \u00b7 Miami</span><strong class="mia__name">' + esc(b.name) + '</strong>';
+        if (b.note) h += '<span class="mia__note">' + esc(b.note) + '</span>';
+        if (b.rooms.length) { h += '<span class="mia__rooms">'; for (var i = 0; i < b.rooms.length; i++) h += '<button type="button" data-r="' + i + '">' + esc(b.rooms[i][0]) + '</button>'; h += '</span>'; }
         info.innerHTML = h; }
       chipState(cur); if (RM) w.jump();
     }
-    function openRoom(i) { var b = byKey(cur); if (!b || !b.rooms.length) return; ri = (i + b.rooms.length) % b.rooms.length; var r = b.rooms[ri]; rimg.classList.remove('is-in'); rimg.onload = function () { rimg.classList.add('is-in'); }; rimg.src = '/assets/miami/' + r[1] + '.jpg'; rimg.alt = b.name + ', ' + r[0].toLowerCase(); if (rimg.complete) rimg.classList.add('is-in'); rcap.textContent = b.name + ' \u00b7 ' + r[0]; room.hidden = false; requestAnimationFrame(function () { stage.classList.add('tw--room'); }); var nx = b.rooms[(ri + 1) % b.rooms.length]; if (b.rooms.length > 1) { var im = new Image(); im.src = '/assets/miami/' + nx[1] + '.jpg'; } room.querySelector('.tw__nav').style.display = b.rooms.length > 1 ? '' : 'none'; }
-    function closeRoom() { if (ri < 0) return; ri = -1; stage.classList.remove('tw--room'); setTimeout(function () { if (ri < 0) room.hidden = true; }, 520); }
+    function openRoom(i) { var b = byKey(cur); if (!b || !b.rooms.length) return; ri = (i + b.rooms.length) % b.rooms.length; var r = b.rooms[ri]; rimg.classList.remove('is-in'); rimg.onload = function () { rimg.classList.add('is-in'); }; rimg.src = '/assets/miami/' + r[1] + '.jpg'; rimg.alt = b.name + ', ' + r[0].toLowerCase(); if (rimg.complete) rimg.classList.add('is-in'); rcap.textContent = b.name + ' \u00b7 ' + r[0]; room.hidden = false; requestAnimationFrame(function () { stage.classList.add('mia--room'); }); var nx = b.rooms[(ri + 1) % b.rooms.length]; if (b.rooms.length > 1) { var im = new Image(); im.src = '/assets/miami/' + nx[1] + '.jpg'; } room.querySelector('.mia__nav').style.display = b.rooms.length > 1 ? '' : 'none'; }
+    function closeRoom() { if (ri < 0) return; ri = -1; stage.classList.remove('mia--room'); setTimeout(function () { if (ri < 0) room.hidden = true; }, 520); }
     function touch() { idleAt = performance.now(); if (hint) hint.style.opacity = '0'; }
     /* chips */
     var list = [['globe', 'Globe'], ['miami', 'Miami']].concat(NAMED.map(function (n) { return [n.key, n.name]; })), html = '';
@@ -242,13 +242,13 @@
     /* the loop tour: runs while nobody is touching it */
     var TOUR = [['globe', 2.6], ['miami', 4.6], ['gc', 4.2], ['r0', 3.4], ['r3', 3.4], ['out', 1.4], ['pt', 4.4], ['me', 4.2], ['r0', 3.2], ['out', 1.2], ['bs', 4.2], ['r1', 3.2], ['out', 1.2], ['miami', 3.4]];
     function tour(now) { if (RM || now - idleAt < 22000) return; if (now < tAt) return; var s = TOUR[ti % TOUR.length]; ti++; tAt = now + s[1] * 1000; if (s[0] === 'out') closeRoom(); else if (s[0].charAt(0) === 'r') openRoom(+s[0].slice(1)); else go(s[0]); }
-    function frame(now) { raf = 0; if (!vis) return; var dt = Math.min(0.05, (now - last) / 1000); last = now; if (w.size()) { if (cur && cur !== 'globe' && cur !== 'miami') { var b = byKey(cur); if (b) w.goal.k = w.kFor(b); } tour(now); w.step(dt); if (ri < 0 || stage.classList.contains('tw--room') === false) w.draw(); } raf = requestAnimationFrame(frame); }
+    function frame(now) { raf = 0; if (!vis) return; var dt = Math.min(0.05, (now - last) / 1000); last = now; if (w.size()) { if (cur && cur !== 'globe' && cur !== 'miami') { var b = byKey(cur); if (b) w.goal.k = w.kFor(b); } tour(now); w.step(dt); if (ri < 0 || stage.classList.contains('mia--room') === false) w.draw(); } raf = requestAnimationFrame(frame); }
     function run() { if (!raf && vis && !document.hidden) { last = performance.now(); raf = requestAnimationFrame(frame); } }
     if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { vis = en[0].isIntersecting; if (vis && !started) { started = true; idleAt = -1e9; ti = RM ? 1 : 0; tAt = 0; if (RM) go('miami'); } run(); }, { threshold: 0.15 }).observe(stage); else { vis = true; started = true; idleAt = -1e9; run(); }
     document.addEventListener('visibilitychange', run);
     go(RM ? 'miami' : 'globe'); w.size(); w.jump(); w.draw();
     window.__twScene = { go: go, room: openRoom, world: w };
   }
-  function boot() { try { intro(); } catch (e) { var el = window.__twIntro; if (el && el.parentNode) el.parentNode.removeChild(el); } try { scene(); } catch (e2) { var s = document.getElementById('twStage'); if (s) s.classList.remove('tw--on'); } }
+  function boot() { try { intro(); } catch (e) { var el = window.__twIntro; if (el && el.parentNode) el.parentNode.removeChild(el); } try { scene(); } catch (e2) { var s = document.getElementById('twStage'); if (s) s.classList.remove('mia--on'); } }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
