@@ -440,7 +440,8 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
 @media(max-width:980px){
   .hero .wrap{grid-template-columns:1fr}
   .stage{max-width:340px}
-  .sec-head,.faq,.apply,.os,.cov,.founder,.showcase{grid-template-columns:1fr}
+  .sec-head,.faq,.apply,.os,.cov,.founder,.showcase,.showcase.wide{grid-template-columns:minmax(0,1fr)}
+  .feature{padding-top:52px}
   .sec-head{align-items:start}
   .fusion{grid-template-columns:1fr}.fcore{padding:6px 0}.fcore::before{display:none}.fcore svg{width:96px;height:96px}
   .dr-cards,.doors,.phases,.pillars{grid-template-columns:1fr}
@@ -452,7 +453,8 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
   .stats.six .stat:nth-child(n+3),.stats.three .stat:nth-child(n+3){border-top:1px solid var(--ln)}
   .stats.three .stat:last-child{grid-column:1/-1}
   .versus,.pace,.twins,.adgrid{grid-template-columns:1fr}
-  .room{grid-template-columns:1fr}
+  .room{grid-template-columns:minmax(0,1fr)}
+  .room-stage{min-height:0}
   .room-menu{flex-direction:row;overflow-x:auto;border-radius:var(--r-tile);scrollbar-width:none}
   .room-menu::-webkit-scrollbar{display:none}
   .room-menu button{flex:none;border-bottom:0;border-right:1px solid var(--ln);padding:0 16px;min-height:50px;grid-template-columns:auto auto;white-space:nowrap}
@@ -1052,7 +1054,7 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
       <span class="eyebrow">A word from the founder</span>
       <blockquote>“We built THOMAS to be the answer: one team, one roof, one machine working to fill your building.”</blockquote>
       <p>I have sat in rooms where a developer showed me 40% occupancy at month eight. Three agencies, two listing subscriptions, a drone package and a social retainer, all pointing at each other while the building bled. We started as a production company in 2015, and the buildings we shot kept asking who was going to run the rest. So we built it: one team that shoots it, posts it, runs the ads and owns the number.</p>
-      <p class="sig">James Thomas <span>· Founder · Eleven years, thousands of buildings, one standard</span></p>
+      <p class="sig">James Thomas <span>· Founder · Eleven years, 1,500+ deals, one standard</span></p>
       <div class="cta"><a class="btn" href="/about">About THOMAS <span class="ar">→</span></a></div>
     </div>
   </div>
