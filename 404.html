@@ -225,6 +225,19 @@ section.block{padding:clamp(76px,9vw,124px) 0;border-bottom:1px solid var(--ln);
 .picker .t small{display:block;font-family:var(--body);text-transform:none;font-size:13px;color:var(--t2);letter-spacing:0;margin-top:5px;font-weight:400}
 .picker .v{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--t3);text-align:right}
 .picker button.on .k,.picker button.on .t small,.picker button.on .v{color:#4a4a45}
+.feedwall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.3vw,18px);align-items:start}
+.fphone{display:block;text-align:left;border:1px solid rgba(246,245,241,.24);border-radius:26px;background:#050505;padding:8px 8px 14px;cursor:zoom-in;box-shadow:0 30px 80px rgba(0,0,0,.5);transition:transform .35s var(--ease),border-color .3s;color:inherit;font:inherit;min-width:0}
+.fphone:hover,.fphone:focus-visible{transform:translateY(-6px);border-color:rgba(246,245,241,.6)}
+.fphone:nth-child(even){margin-top:30px}
+.fphone .phone-top{padding:8px 8px 10px;font-size:11px}
+.fphone .phone-top span:nth-child(2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fphone .phone-screen{display:block;border-radius:6px}
+.fphone .phone-bot{padding:10px 6px 4px}.fphone .phone-bot i{width:13px;height:13px;border-width:1.2px;border-radius:4px}
+.fcap{display:block;padding:10px 8px 0;border-top:1px solid var(--ln);margin-top:8px}
+.fcap b{display:block;font-family:var(--anton);font-weight:400;text-transform:uppercase;font-size:clamp(15px,1.45vw,20px);line-height:1.05;letter-spacing:.01em}
+.fcap small{display:block;font-size:11.5px;color:var(--t2);margin-top:4px;line-height:1.35}
+.igline{margin:22px 0 0;text-align:center;color:var(--t2);font-size:14.5px}
+.igline a{color:var(--tx);font-weight:600;border-bottom:1px solid var(--ln2);padding-bottom:2px;white-space:nowrap}
 .ticks{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:16px;border:1px solid var(--ln);border-radius:var(--r-tile);overflow:hidden}
 .ticks div{padding:16px 18px;font-size:13.5px;color:var(--t2);border-left:1px solid var(--ln)}
 .ticks div:first-child{border-left:0}
@@ -442,6 +455,8 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
   .stage{max-width:340px}
   .sec-head,.faq,.apply,.os,.cov,.founder,.showcase,.showcase.wide{grid-template-columns:minmax(0,1fr)}
   .feature{padding-top:52px}
+  .feedwall{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 calc(-1*clamp(20px,4vw,40px));padding:4px clamp(20px,4vw,40px) 10px;scrollbar-width:none}.feedwall::-webkit-scrollbar{display:none}
+  .fphone{flex:0 0 min(66%,300px);scroll-snap-align:center}.fphone:nth-child(even){margin-top:0}.fcap b{font-size:18px}
   .sec-head{align-items:start}
   .fusion{grid-template-columns:1fr}.fcore{padding:6px 0}.fcore::before{display:none}.fcore svg{width:96px;height:96px}
   .dr-cards,.doors,.phases,.pillars{grid-template-columns:1fr}
@@ -494,16 +509,16 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
 </style>
 </head>
 <body>
-<div class="tv-ver" aria-hidden="true">v3.0</div>
+<div class="tv-ver" aria-hidden="true">v3.1</div>
 <a class="skip" href="#main">Skip to content</a>
 
 <nav class="nav" id="nav" aria-label="Main">
   <div class="navwrap"><div class="bar">
     <a class="brand" href="#top" aria-label="THOMAS home"><img src="/assets/v3/thomas-logo-white.png" alt="THOMAS" width="900" height="129"><small>Content · Social · Ads</small></a>
     <div class="links">
+      <a href="#feeds">Feeds</a>
       <a href="#engine">The Engine</a>
       <a href="#proof">Proof</a>
-      <a href="#feeds">Feeds</a>
       <a href="#films">Films</a>
       <a href="#work">Work</a>
       <a href="#paid">Ads</a>
@@ -516,7 +531,7 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
     </div>
   </div></div>
   <div class="sheet" id="sheet">
-    <a href="#engine">The Engine</a><a href="#proof">Proof</a><a href="#feeds">Feeds</a><a href="#films">Films</a><a href="#work">Work</a><a href="#paid">Ads</a><a href="#doors">Who we serve</a><a href="#faq">FAQ</a><a href="/about">About</a><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Book a call →</a>
+    <a href="#feeds">Feeds</a><a href="#engine">The Engine</a><a href="#proof">Proof</a><a href="#films">Films</a><a href="#work">Work</a><a href="#paid">Ads</a><a href="#doors">Who we serve</a><a href="#faq">FAQ</a><a href="/about">About</a><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Book a call →</a>
   </div>
 </nav>
 
@@ -567,6 +582,29 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
     <img src="/assets/v3/clients/greystar.png" alt="Greystar" loading="lazy"><img src="/assets/v3/clients/rpm-living.svg" alt="RPM Living" class="tall" loading="lazy"><img src="/assets/v3/clients/related.svg" alt="Related" loading="lazy"><img src="/assets/v3/clients/terra.svg" alt="Terra" loading="lazy"><img src="/assets/v3/clients/cbre.svg" alt="CBRE" loading="lazy"><img src="/assets/v3/clients/jll.svg" alt="JLL" loading="lazy"><img src="/assets/v3/clients/newmark.svg" alt="Newmark" loading="lazy"><img src="/assets/v3/clients/colliers.svg" alt="Colliers" class="tall box" loading="lazy"><img src="/assets/v3/clients/cushman-wakefield.svg" alt="Cushman &amp; Wakefield" loading="lazy"><img src="/assets/v3/clients/berkadia.svg" alt="Berkadia" loading="lazy"><img src="/assets/v3/clients/walker-dunlop.svg" alt="Walker &amp; Dunlop" loading="lazy"><img src="/assets/v3/clients/integra.png" alt="Integra" loading="lazy">
   </div></div>
 </div>
+
+<section class="block" id="feeds"><span class="anchor" id="social"></span>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">01 · Social media · The feeds</span><h2>The feed renters <span class="i">judge you on.</span></h2></div>
+      <p class="lede">Renters decide on their phone, long before they call. We plan, shoot, design and post the whole account, so what they see makes them book the tour. These are feeds we run. Tap one to open it.</p>
+    </div>
+    <div class="feedwall rv" id="feedWall" aria-label="Instagram feeds run by THOMAS">
+      <button class="fphone" data-full="/assets/v3/feed-grove-central.jpg" data-cap="Grove Central · Coconut Grove, Miami · lease-up" aria-label="Open the Grove Central feed, Coconut Grove, Miami · lease-up"><span class="phone-top"><span>‹</span><span>Grove Central</span><span>Follow</span></span><span class="phone-screen"><img src="/assets/v3/feed-grove-central.jpg" alt="Instagram feed grid, Grove Central" width="900" height="900"></span><span class="phone-bot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="fcap"><b>Grove Central</b><small>Coconut Grove, Miami · lease-up</small></span></button>
+      <button class="fphone" data-full="/assets/v3/feed-metro-edgewater.jpg" data-cap="Metro Edgewater · Edgewater, Miami · lease-up" aria-label="Open the Metro Edgewater feed, Edgewater, Miami · lease-up"><span class="phone-top"><span>‹</span><span>Metro Edgewater</span><span>Follow</span></span><span class="phone-screen"><img src="/assets/v3/feed-metro-edgewater.jpg" alt="Instagram feed grid, Metro Edgewater" width="900" height="900"></span><span class="phone-bot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="fcap"><b>Metro Edgewater</b><small>Edgewater, Miami · lease-up</small></span></button>
+      <button class="fphone" data-full="/assets/v3/feed-biscayne-shores.jpg" data-cap="Biscayne Shores · Miami · waterfront community" aria-label="Open the Biscayne Shores feed, Miami · waterfront community"><span class="phone-top"><span>‹</span><span>Biscayne Shores</span><span>Follow</span></span><span class="phone-screen"><img src="/assets/v3/feed-biscayne-shores.jpg" alt="Instagram feed grid, Biscayne Shores" width="900" height="900"></span><span class="phone-bot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="fcap"><b>Biscayne Shores</b><small>Miami · waterfront community</small></span></button>
+      <button class="fphone" data-full="/assets/v3/feed-02.jpg" data-cap="Community feed · Design and architecture forward" aria-label="Open the Community feed feed, Design and architecture forward"><span class="phone-top"><span>‹</span><span>Community feed</span><span>Follow</span></span><span class="phone-screen"><img src="/assets/v3/feed-02.jpg" alt="Instagram feed grid, Community feed" width="900" height="900" loading="lazy"></span><span class="phone-bot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="fcap"><b>Community feed</b><small>Design and architecture forward</small></span></button>
+      <button class="fphone" data-full="/assets/v3/feed-03.jpg" data-cap="Community feed · Neighborhood and nightlife forward" aria-label="Open the Community feed feed, Neighborhood and nightlife forward"><span class="phone-top"><span>‹</span><span>Community feed</span><span>Follow</span></span><span class="phone-screen"><img src="/assets/v3/feed-03.jpg" alt="Instagram feed grid, Community feed" width="900" height="900" loading="lazy"></span><span class="phone-bot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="fcap"><b>Community feed</b><small>Neighborhood and nightlife forward</small></span></button>
+    </div>
+    <div class="ticks rv">
+      <div><b>01</b>Reels, stories and carousels</div>
+      <div><b>02</b>Captions, scheduling and publishing</div>
+      <div><b>03</b>Community and DM management</div>
+      <div><b>04</b>Creators filmed at your property</div>
+    </div>
+    <p class="igline rv">We run our own the same way. <a href="https://www.instagram.com/thomasproductionsco/" target="_blank" rel="noopener">@thomasproductionsco on Instagram →</a></p>
+  </div>
+</section>
 
 <section class="block" id="engine"><span class="anchor" id="what"></span>
   <div class="wrap">
@@ -663,38 +701,6 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
     <div class="twins">
       <a class="pcard rv" href="/case-study"><img src="/assets/v3/proof-grove-central.jpg" alt="Grove Central at dusk, Coconut Grove, Miami" loading="lazy"><div><span class="num" style="color:#fff">Case study · Coconut Grove, Miami</span><h3>Grove Central</h3><p>402 units, delivered in 2024. More than 30% leased inside the first month, with content, social and paid ads run by one team.</p><span class="go">Read the full case study →</span></div></a>
       <a class="pcard rv" href="#films"><img src="/assets/v3/proof-metro-edgewater.jpg" alt="Metro Edgewater at sunset, Miami" loading="lazy"><div><span class="num" style="color:#fff">The other top performer · Miami</span><h3>Metro Edgewater</h3><p>The second building Greystar named. Content, social and ads run by the same team that shot it, including the commercial.</p><span class="go">Watch the Metro film →</span></div></a>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="feeds"><span class="anchor" id="social"></span>
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div><span class="eyebrow">01 · Social media · The feeds</span><h2>The feed renters <span class="i">judge you on.</span></h2></div>
-      <p class="lede">Renters decide on their phone, long before they call. We plan, shoot, design and post the whole account, so what they see makes them book the tour. Pick a feed to feature it.</p>
-    </div>
-    <div class="showcase rv">
-      <div class="feature">
-        <span class="num frame-tag">Featured feed</span><span class="num frame-idx" id="feedIdx">01 / 05</span>
-        <div class="phone">
-          <div class="phone-top"><span>‹</span><span id="feedName">Grove Central</span><span>Follow</span></div>
-          <div class="phone-screen"><img id="feedA" src="/assets/v3/feed-grove-central.jpg" alt="Instagram feed grid for Grove Central" width="900" height="900"><img id="feedB" class="out" alt="" width="900" height="900"></div>
-          <div class="phone-bot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        </div>
-      </div>
-      <div class="picker" id="feedList" role="listbox" aria-label="Feeds">
-        <button class="on" role="option" aria-selected="true" data-src="/assets/v3/feed-grove-central.jpg" data-name="Grove Central"><span class="k">01</span><span class="t">Grove Central<small>Coconut Grove, Miami · lease-up</small></span><span class="v">Featured</span></button>
-        <button role="option" aria-selected="false" data-src="/assets/v3/feed-metro-edgewater.jpg" data-name="Metro Edgewater"><span class="k">02</span><span class="t">Metro Edgewater<small>Edgewater, Miami · lease-up</small></span><span class="v">Lifestyle-led</span></button>
-        <button role="option" aria-selected="false" data-src="/assets/v3/feed-biscayne-shores.jpg" data-name="Biscayne Shores"><span class="k">03</span><span class="t">Biscayne Shores<small>Miami · waterfront community</small></span><span class="v">On the water</span></button>
-        <button role="option" aria-selected="false" data-src="/assets/v3/feed-02.jpg" data-name="Community feed"><span class="k">04</span><span class="t">Community feed<small>Design and architecture forward</small></span><span class="v">Design-led</span></button>
-        <button role="option" aria-selected="false" data-src="/assets/v3/feed-03.jpg" data-name="Community feed"><span class="k">05</span><span class="t">Community feed<small>Neighborhood and nightlife forward</small></span><span class="v">Neighborhood-led</span></button>
-      </div>
-    </div>
-    <div class="ticks rv">
-      <div><b>01</b>Reels, stories and carousels</div>
-      <div><b>02</b>Captions, scheduling and publishing</div>
-      <div><b>03</b>Community and DM management</div>
-      <div><b>04</b>Creators filmed at your property</div>
     </div>
   </div>
 </section>
@@ -1066,10 +1072,10 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
   <div class="wrap">
     <div class="foot">
       <div><img src="/assets/v3/thomas-logo-white.png" alt="THOMAS" width="900" height="129" loading="lazy"><p>We fill buildings. Content, social, ads and leasing under one roof. Nationwide since 2015.</p></div>
-      <div><h4>Explore</h4><a href="#engine">The Engine</a><a href="#proof">Proof</a><a href="#feeds">Feeds</a><a href="#work">Work</a><a href="#doors">Who we serve</a><a href="/about">About</a><a href="/case-study">Case study</a><a href="/portfolio">Portfolio</a></div>
+      <div><h4>Explore</h4><a href="#feeds">Feeds</a><a href="#engine">The Engine</a><a href="#proof">Proof</a><a href="#work">Work</a><a href="#doors">Who we serve</a><a href="/about">About</a><a href="/case-study">Case study</a><a href="/portfolio">Portfolio</a></div>
       <div><h4>Get in touch</h4><a href="https://calendly.com/thomaspros" target="_blank" rel="noopener">Book a call</a><a href="mailto:james@thomasproductionsco.com">james@thomasproductionsco.com</a><a href="tel:+15613860962">561.386.0962</a><a href="https://www.instagram.com/thomasproductionsco/" target="_blank" rel="noopener">Instagram</a><a href="/privacy">Privacy</a></div>
     </div>
-    <div class="fine"><span>© 2026 35 Collective LLC d/b/a Thomas Productions. All rights reserved. · v3.0</span><span>We shoot it. We post it. We fill the building.</span></div>
+    <div class="fine"><span>© 2026 35 Collective LLC d/b/a Thomas Productions. All rights reserved. · v3.1</span><span>We shoot it. We post it. We fill the building.</span></div>
   </div>
 </footer>
 
@@ -1119,18 +1125,7 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
     })},{threshold:.35}).observe(stage);
   }else if(!rm){loadReel(0,true)}
 
-  /* feed picker */
-  var fb=all('#feedList button'),fa=$('feedA'),fbi=$('feedB'),fcur=0,ftimer=null,ftouched=false,front=fa,back=fbi;
-  function showFeed(i){
-    if(i===fcur)return;fcur=i;var b=fb[i],src=b.getAttribute('data-src'),name=b.getAttribute('data-name');
-    fb.forEach(function(x,k){x.classList.toggle('on',k===i);x.setAttribute('aria-selected',k===i?'true':'false')});
-    $('feedIdx').textContent=('0'+(i+1)).slice(-2)+' / 0'+fb.length;$('feedName').textContent=name;
-    var pre=new Image();pre.onload=function(){back.src=src;back.alt='Instagram feed grid for '+name;back.classList.remove('out');front.classList.add('out');var t=front;front=back;back=t};pre.src=src;
-  }
-  fb.forEach(function(b,i){b.addEventListener('click',function(){ftouched=true;clearInterval(ftimer);showFeed(i)})});
-  if('IntersectionObserver' in window&&!rm){
-    new IntersectionObserver(function(es){es.forEach(function(e){clearInterval(ftimer);if(e.isIntersecting&&!ftouched)ftimer=setInterval(function(){showFeed((fcur+1)%fb.length)},3800)})},{threshold:.3}).observe($('feedList'));
-  }
+  /* feed wall: opens in the lightbox (bound below) */
 
   /* films */
   var films={metro:{hls:'/video/metro/index.m3u8',mp4:'/video/metro-edgewater.mp4',poster:'/assets/v3/film-metro-edgewater.jpg',tag:'Featured film · 01:41',sub:'Metro Edgewater · Miami',title:'The official commercial'},
@@ -1176,6 +1171,8 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
   function lbClose(){lb.classList.remove('open');d.body.style.overflow='';lbi.src=''}
   var bs=all('#bsGrid button'),bsSet=bs.map(function(b){return{src:b.getAttribute('data-full'),cap:b.getAttribute('data-cap')}});
   bs.forEach(function(b,i){b.addEventListener('click',function(){lbOpen(bsSet,i)})});
+  var fw=all('#feedWall button'),fwSet=fw.map(function(b){return{src:b.getAttribute('data-full'),cap:b.getAttribute('data-cap')}});
+  fw.forEach(function(b,i){b.addEventListener('click',function(){lbOpen(fwSet,i)})});
   $('roomStage').addEventListener('click',function(){var s=rb.map(function(b){return{src:b.getAttribute('data-src'),cap:b.querySelector('.t').textContent}});lbOpen(s,rcur)});
   $('lbClose').addEventListener('click',lbClose);$('lbPrev').addEventListener('click',function(e){e.stopPropagation();lbShow(li-1)});$('lbNext').addEventListener('click',function(e){e.stopPropagation();lbShow(li+1)});
   lb.addEventListener('click',function(e){if(e.target===lb)lbClose()});
