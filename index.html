@@ -37,7 +37,7 @@ img,svg,video{display:block;max-width:100%}
 button{font:inherit;color:inherit}
 ::selection{background:rgba(246,245,241,.22)}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,40px)}
-.anchor{position:relative;top:-96px;display:block;height:0;visibility:hidden}
+.anchor{display:block;height:0;visibility:hidden}
 .skip{position:absolute;left:-999px;top:0;background:var(--paper);color:var(--ink);padding:10px 16px;z-index:600;border-radius:0 0 10px 0}
 .skip:focus{left:0}
 .eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--t2);font-weight:600;display:inline-flex;align-items:center;gap:10px}
@@ -202,6 +202,7 @@ section.block{padding:clamp(76px,9vw,124px) 0;border-bottom:1px solid var(--ln);
 
 /* showcase picker (feeds, films) */
 .showcase{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(18px,2.6vw,36px);align-items:stretch}
+.showcase.wide{grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr)}
 .feature{border:1px solid var(--ln2);border-radius:var(--r-card);background:var(--glass);padding:clamp(18px,2.4vw,34px);display:grid;place-items:center;position:relative;overflow:hidden}
 .phone{position:relative;width:min(100%,380px);border-radius:38px;border:1px solid rgba(246,245,241,.28);background:#050505;padding:12px;box-shadow:0 40px 100px rgba(0,0,0,.55)}
 .phone-top{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 12px;font-size:12px;font-weight:600;letter-spacing:.02em}
@@ -469,6 +470,7 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
   .fields{grid-template-columns:1fr}
   .rows li{grid-template-columns:1fr;gap:4px}
   .stat{padding:20px 16px}
+  .stats.six .stat{font-size:clamp(24px,7vw,36px)}
   .picker button{grid-template-columns:28px 1fr}.picker .v{display:none}
   .pcard{min-height:320px}
   .grid12{grid-template-columns:repeat(2,1fr)}
@@ -697,7 +699,7 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
       <div><span class="eyebrow">02 · Films &amp; reels</span><h2>Content that <span class="i">stops the scroll.</span></h2></div>
       <p class="lede">A cinematic film for the launch. Vertical reels for the feed. Shot on property by our crews, then cut to be posted and run as ads. Select a film to play it.</p>
     </div>
-    <div class="showcase rv" style="grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr)">
+    <div class="showcase wide rv">
       <div class="film" id="film">
         <video id="filmVid" playsinline preload="none" poster="/assets/v3/film-metro-edgewater.jpg" controls style="display:none"></video>
         <img id="filmPoster" src="/assets/v3/film-metro-edgewater.jpg" alt="Metro Edgewater official commercial" loading="lazy">
@@ -1102,8 +1104,8 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
   chips.forEach(function(c,i){c.addEventListener('click',function(){loadReel(i,true)})});
   sv.addEventListener('ended',function(){loadReel(cur+1,true)});
   sv.addEventListener('timeupdate',function(){if(sv.duration)prog.style.width=(sv.currentTime/sv.duration*100)+'%'});
-  sv.addEventListener('click',function(){if(sv.paused){userPaused=false;sv.play()}else{userPaused=true;sv.pause()}});
-  snd.addEventListener('click',function(){sv.muted=!sv.muted;snd.setAttribute('aria-pressed',sv.muted?'false':'true');if(!sv.muted&&sv.paused){userPaused=false;var p=sv.play();p&&p.catch&&p.catch(function(){})}});
+  sv.addEventListener('click',function(){if(!sv.getAttribute('src')){loadReel(cur,true);return}if(sv.paused){userPaused=false;sv.play()}else{userPaused=true;sv.pause()}});
+  snd.addEventListener('click',function(){if(!sv.getAttribute('src'))loadReel(cur,false);sv.muted=!sv.muted;snd.setAttribute('aria-pressed',sv.muted?'false':'true');if(!sv.muted&&sv.paused){userPaused=false;var p=sv.play();p&&p.catch&&p.catch(function(){})}});
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){es.forEach(function(e){
       if(e.isIntersecting){if(!seen){seen=true;if(!rm)loadReel(0,true)}else if(!rm&&!userPaused){var p=sv.play();p&&p.catch&&p.catch(function(){})}}
