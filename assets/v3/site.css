@@ -492,7 +492,7 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
 .phero{position:relative;padding:clamp(130px,17vh,190px) 0 clamp(48px,7vh,84px);border-bottom:1px solid var(--ln);overflow:hidden}
 .phero.photo{min-height:min(78vh,720px);display:flex;align-items:flex-end}
 .phero .bg{position:absolute;inset:0}.phero .bg img{width:100%;height:100%;object-fit:cover}
-.phero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.55),rgba(10,10,10,.2) 38%,rgba(10,10,10,.92))}
+.phero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.78),rgba(10,10,10,.42) 62%,rgba(10,10,10,.3)),linear-gradient(180deg,rgba(10,10,10,.5),rgba(10,10,10,.12) 36%,rgba(10,10,10,.96))}
 .phero .wrap{position:relative}
 .phero h1{max-width:16ch}
 .phero .lede{max-width:62ch;margin-top:18px}
@@ -525,3 +525,6 @@ footer{padding:clamp(48px,6vw,80px) 0 44px}
 .tbl td{padding:12px;border-bottom:1px solid var(--ln);color:var(--t2)}.tbl tr.hi td{color:var(--tx);font-weight:600;background:rgba(246,245,241,.05)}
 .tblwrap{overflow-x:auto;border:1px solid var(--ln);border-radius:var(--r-tile)}
 @media(max-width:980px){.split,.cards3,.cards2{grid-template-columns:minmax(0,1fr)}.gal,.gal.four{grid-template-columns:repeat(2,minmax(0,1fr))}.gal .wide{grid-column:span 2}}
+
+.phero.photo .wrap{width:100%}
+@media(max-width:980px){.phero .bg::after{background:linear-gradient(180deg,rgba(10,10,10,.62),rgba(10,10,10,.6) 45%,rgba(10,10,10,.97))}}
