@@ -196,7 +196,51 @@
   /* ---------- film player ----------
      The films are stored in small parts (video/v4/<film>/): a playlist, one header part and the picture parts.
      Apple browsers play the playlist themselves. Other browsers get the parts handed to the video element
-     one after another. If either way fails, the small single-file copy plays instead. */
+     one after another. If either way fails, the small single-file copy plays instead.
+     When the pointer rests on a play button (or it is touched or focused) the first parts are fetched
+     ahead of the click, so the film starts sooner. */
+  var pre = {};   // files fetched ahead of a click: address -> promise of the file's content
+  function preGet(u, asText) {
+    if (!pre[u]) {
+      pre[u] = fetch(u).then(function (r) {
+        if (!r.ok) throw new Error('http ' + r.status);
+        return asText ? r.text() : r.arrayBuffer();
+      });
+      pre[u].catch(function () {});
+    }
+    return pre[u];
+  }
+  function filmWay(codecs) {
+    var t = d.createElement('video');
+    var apple = /Apple/.test(navigator.vendor || '');
+    var hls = !!(t.canPlayType && t.canPlayType('application/vnd.apple.mpegurl'));
+    var MS = window.MediaSource;
+    var type = 'video/mp4; codecs="' + (codecs || 'avc1.640028,mp4a.40.2') + '"';
+    var mse = !!(MS && MS.isTypeSupported && MS.isTypeSupported(type) && window.fetch && window.Promise);
+    return { type: type, way: ((apple && hls) || (!mse && hls)) ? 'hls' : (mse ? 'mse' : 'mp4') };
+  }
+  function playlist(txt) {
+    var init = (txt.match(/#EXT-X-MAP:URI="([^"]+)"/) || [])[1], parts = [], total = 0;
+    txt.split(/\r?\n/).forEach(function (l) {
+      var m = l.match(/^#EXTINF:([0-9.]+)/);
+      if (m) total += parseFloat(m[1]);
+      else if (l && l.charAt(0) !== '#') parts.push(l);
+    });
+    return { init: init, parts: parts, total: total };
+  }
+  function warmFilm(dir, codecs) {
+    try {
+      if (!dir || dir.slice(-1) !== '/' || pre[dir + 'index.m3u8']) return;
+      var c = navigator.connection;
+      if (c && c.saveData) return;
+      if (filmWay(codecs).way !== 'mse') return;
+      preGet(dir + 'index.m3u8', true).then(function (txt) {
+        var pl = playlist(txt);
+        if (pl.init) preGet(dir + pl.init);
+        if (pl.parts.length) preGet(dir + pl.parts[0]);
+      }).catch(function () {});
+    } catch (e) {}
+  }
   function playFilm(v, dir, mp4, codecs) {
     var st = { closed: false, fell: false, ctrl: null, url: null };
     function go() { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
@@ -216,18 +260,14 @@
       if (st.url) { try { URL.revokeObjectURL(st.url); } catch (e) {} }
     };
     if (!dir || dir.slice(-1) !== '/') { v.src = dir || mp4; return; }
-    var apple = /Apple/.test(navigator.vendor || '');
-    var hls = !!v.canPlayType('application/vnd.apple.mpegurl');
-    var MS = window.MediaSource;
-    var type = 'video/mp4; codecs="' + (codecs || 'avc1.640028,mp4a.40.2') + '"';
-    var mse = !!(MS && MS.isTypeSupported && MS.isTypeSupported(type) && window.fetch && window.Promise);
-    if ((apple && hls) || (!mse && hls)) {
+    var fw = filmWay(codecs), type = fw.type;
+    if (fw.way === 'hls') {
       v.addEventListener('error', fallback, { once: true });
       v.src = dir + 'master.m3u8';
       return;
     }
-    if (!mse) { fallback(); return; }
-    var ms = new MS();
+    if (fw.way !== 'mse') { fallback(); return; }
+    var ms = new window.MediaSource();
     st.ctrl = window.AbortController ? new AbortController() : null;
     st.url = URL.createObjectURL(ms);
     v.src = st.url;
@@ -243,6 +283,14 @@
           return new Promise(function (ok) { setTimeout(ok, 900); }).then(function () { return get(u, tries - 1); });
         });
       }
+      function take(u) {   // content fetched ahead of the click, if any
+        var p = pre[u];
+        if (!p) return Promise.resolve(null);
+        delete pre[u];
+        return p.then(function (x) { return x; }, function () { return null; });
+      }
+      function text(u) { return take(u).then(function (x) { return x != null ? x : get(u, 2).then(function (r) { return r.text(); }); }); }
+      function bytes(u) { return take(u).then(function (x) { return x != null ? x : get(u, 2).then(function (r) { return r.arrayBuffer(); }); }); }
       function add(buf) {
         return new Promise(function (ok, no) {
           function off() { sb.removeEventListener('updateend', done); sb.removeEventListener('error', bad); }
@@ -252,21 +300,18 @@
           try { sb.appendBuffer(buf); } catch (e) { off(); no(e); }
         });
       }
-      get(dir + 'index.m3u8', 2).then(function (r) { return r.text(); }).then(function (txt) {
-        var init = (txt.match(/#EXT-X-MAP:URI="([^"]+)"/) || [])[1];
-        var lines = txt.split(/\r?\n/), parts = [], total = 0;
-        lines.forEach(function (l) {
-          var m = l.match(/^#EXTINF:([0-9.]+)/);
-          if (m) total += parseFloat(m[1]);
-          else if (l && l.charAt(0) !== '#') parts.push(l);
-        });
+      text(dir + 'index.m3u8').then(function (txt) {
+        var pl = playlist(txt), init = pl.init, parts = pl.parts, total = pl.total;
         if (!init || !parts.length) throw new Error('playlist');
         try { if (total > 0) ms.duration = total; } catch (e) {}
         var list = [init].concat(parts), i = 0, started = false;
+        var early = bytes(dir + list[1]);   // the first picture part travels alongside the header part
+        early.catch(function () {});
         function next() {
           if (st.closed || st.fell) return;
           if (i >= list.length) { try { if (ms.readyState === 'open') ms.endOfStream(); } catch (e) {} return; }
-          return get(dir + list[i++], 2).then(function (r) { return r.arrayBuffer(); }).then(add).then(function () {
+          var k = i++;
+          return (k === 1 ? early : bytes(dir + list[k])).then(add).then(function () {
             if (!started && v.buffered.length) {
               started = true;
               var s0 = v.buffered.start(0);
@@ -299,6 +344,12 @@
   }
   if (lb) {
     $$('[data-film]').forEach(function (b) {
+      var hov = 0;
+      function warm() { warmFilm(b.getAttribute('data-film'), b.getAttribute('data-codecs')); }
+      b.addEventListener('pointerenter', function () { clearTimeout(hov); hov = setTimeout(warm, 90); });
+      b.addEventListener('pointerleave', function () { clearTimeout(hov); });
+      b.addEventListener('focus', warm);
+      b.addEventListener('touchstart', warm, { passive: true });
       b.addEventListener('click', function (e) {
         e.preventDefault();
         var v = d.createElement('video');
