@@ -60,7 +60,7 @@
   }
 
   /* ---------- reveals ---------- */
-  var revealSel = '.rv,.ln,.wipe,.grow,.usmap,.frag';
+  var revealSel = '.rv,.ln,.wipe,.grow,.usmap,.frag,.hero__big';
   var revealEls = $$(revealSel);
   function show(el) {
     el.classList.add('in');
@@ -389,6 +389,12 @@
 
   /* ---------- inquiry form: opens the visitor's own email, nothing is sent from the page ---------- */
   $$('form[data-mailto]').forEach(function (f) {
+    // the form opens on the choice that fits the page it is on
+    var role = f.elements.role, where = location.pathname;
+    if (role && role.options) {
+      if (where.indexOf('/property-managers') > -1) role.selectedIndex = 1;
+      else if (where.indexOf('/investment-sales') > -1) role.selectedIndex = 2;
+    }
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       var g = function (n) { var el = f.elements[n]; return el ? (el.value || '').trim() : ''; };
