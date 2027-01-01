@@ -60,7 +60,18 @@
   }
 
   /* ---------- reveals ---------- */
-  var revealSel = '.rv,.ln,.wipe,.grow,.usmap,.frag,.hero__big';
+  /* cropped pictures need the file that fills their height too, not only their width */
+  var fill = function () {
+    document.querySelectorAll('img[srcset][width][height]').forEach(function (i) {
+      if (!i.offsetWidth) return;
+      var cover = getComputedStyle(i).objectFit === 'cover';
+      var need = Math.ceil(Math.max(i.offsetWidth, cover ? i.offsetHeight * i.getAttribute('width') / i.getAttribute('height') : 0) * 1.1);
+      i.sizes = need + 'px';
+    });
+  };
+  fill(); window.addEventListener('load', fill); window.addEventListener('resize', fill);
+
+  var revealSel = '.rv,.ln,.wipe,.grow,.usmap,.frag,.hero__big,.posts';
   var revealEls = $$(revealSel);
   function show(el) {
     el.classList.add('in');
