@@ -29,6 +29,7 @@
         if (el.hasAttribute('data-clear')) hd.setAttribute('data-clear', '1'); else hd.removeAttribute('data-clear');
       }
       var open = d.body.classList.contains('mm-open');
+      hd.classList.toggle('is-top', !open && y < 120 && !!d.querySelector('#main > .hero, #main > .ph--media'));
       if (!open && y > 320 && y > lastY + 4) hd.classList.add('is-hidden');
       else if (y < lastY - 4 || y <= 320) hd.classList.remove('is-hidden');
     }
