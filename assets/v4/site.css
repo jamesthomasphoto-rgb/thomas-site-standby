@@ -732,3 +732,10 @@ div.plate[data-theme]{margin-block:clamp(10px,1.4vw,20px)}
 .quotes.quotes--mix>figure.post{padding:0;gap:0;min-height:0;background:none;overflow:hidden}
 .quotes.quotes--mix>figure.post::before{content:none}
 .close__media img{filter:saturate(.45)}
+
+/* the commercial, straight after the opening */
+.film--wide{aspect-ratio:1920/818}
+.films--one{grid-template-columns:minmax(0,1fr)}
+.films--one .film{aspect-ratio:1920/818}
+@media(max-width:720px){.film--wide,.films--one .film{aspect-ratio:4/5}.film--wide img{object-position:46% 50%}}
+#film{padding-bottom:0}
