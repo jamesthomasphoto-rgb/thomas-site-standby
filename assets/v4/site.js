@@ -429,3 +429,13 @@
   /* ---------- year ---------- */
   $$('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();
+/* v6.0: the opening picture moves more slowly than the page */
+(function () {
+  var p = document.querySelector('.hero__par');
+  if (!p || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+  var t = false;
+  window.addEventListener('scroll', function () {
+    if (t) return; t = true;
+    requestAnimationFrame(function () { t = false; var y = window.scrollY; if (y < window.innerHeight * 1.2) p.style.setProperty('--y', Math.min(y * 0.18, window.innerHeight * 0.04) + 'px'); });
+  }, { passive: true });
+})();
